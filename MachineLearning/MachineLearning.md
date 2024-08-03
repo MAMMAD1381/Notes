@@ -8,6 +8,7 @@
   - [Assumptions of Linear Regression](#assumptions-of-linear-regression)
   - [Feature Selection Methods](#feature-selection-methods)
   - [Types of Regressions](#types-of-regressions)
+  - [Metrics for Evaluation](#metrics-for-evaluation)
 - [Classification](#classification)
 - [Clustering](#clustering)
 - [Association Rule Learning](#association-rule-learning)
@@ -61,6 +62,12 @@
 - Decision Tree Regression
 - Random Forest Regression
 
+## Metrics for Evaluation
+- R squared :
+  doesn't care about number of predictors(features), if you add a feature with neutral effect it won't change
+- adjusted R squared :
+  it penalize adding different features if they don't affect the overall quality of model in a good way
+  
 # Classification
 # Clustering
 # Association Rule Learning
