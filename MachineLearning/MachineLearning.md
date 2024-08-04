@@ -16,6 +16,7 @@
   - [KNN algorithm](#knn-algorithm)
   - [kernel functions for SVM](#kernel-functions-for-svm)
   - [Naive bayes Main Steps:](#naive-bayes-main-steps)
+  - [Classification methods Comparison](#classification-methods-comparison)
 - [Clustering](#clustering)
 - [Association Rule Learning](#association-rule-learning)
 - [Reinforcement Learning](#reinforcement-learning)
@@ -101,7 +102,6 @@
 ![kernel functions](./kernel%20functions.png)
 
 ## Naive bayes Main Steps:
-
 ![naive bayes step 1](./naive%20bayes%201.png)
 **for this example case follow below steps:**
 <p float="left">
@@ -110,6 +110,8 @@
   <img src="./naive%20bayes%204.png" width="360" height="230"/>
 </p>
 
+## Classification methods Comparison
+![classification comparison](./classification%20comparison.png)
 
 # Clustering
 # Association Rule Learning
