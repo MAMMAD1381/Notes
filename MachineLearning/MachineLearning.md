@@ -11,6 +11,11 @@
   - [Metrics for Evaluation](#metrics-for-evaluation)
   - [different Regression comparison](#different-regression-comparison)
 - [Classification](#classification)
+  - [Some Types of Classification](#some-types-of-classification)
+  - [Selecting Bert Curve in Logistic Regression](#selecting-bert-curve-in-logistic-regression)
+  - [KNN algorithm](#knn-algorithm)
+  - [kernel functions for SVM](#kernel-functions-for-svm)
+  - [Naive bayes Main Steps:](#naive-bayes-main-steps)
 - [Clustering](#clustering)
 - [Association Rule Learning](#association-rule-learning)
 - [Reinforcement Learning](#reinforcement-learning)
@@ -73,6 +78,39 @@
 ![different regressions comparison](./comparison.png)
 
 # Classification
+
+## Some Types of Classification
+- Logistic Regression
+- KNN Classifier
+- SVM Classifier
+- SVM (Non linear kernel) Classifier
+- Naive bayes classifier
+- Decision Tree Classifier
+- Random Forest Classifier
+
+## Selecting Bert Curve in Logistic Regression
+<p float="left">
+  <img src="./maximum likelihood.png" width="550" height="300" />
+  <img src="./likelihood comparison.png" width="550" height="300"/>
+</p>
+
+## KNN algorithm
+![knn algorithm](knn.png)
+
+## kernel functions for SVM
+![kernel functions](./kernel%20functions.png)
+
+## Naive bayes Main Steps:
+
+![naive bayes step 1](./naive%20bayes%201.png)
+**for this example case follow below steps:**
+<p float="left">
+  <img src="./naive%20bayes%202.png" width="360" height="230" />
+  <img src="./naive%20bayes%203.png" width="360" height="230"/>
+  <img src="./naive%20bayes%204.png" width="360" height="230"/>
+</p>
+
+
 # Clustering
 # Association Rule Learning
 # Reinforcement Learning
