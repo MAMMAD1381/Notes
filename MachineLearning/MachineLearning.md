@@ -18,6 +18,11 @@
   - [Naive bayes Main Steps:](#naive-bayes-main-steps)
   - [Classification methods Comparison](#classification-methods-comparison)
 - [Clustering](#clustering)
+  - [Types of Clustering algorithm](#types-of-clustering-algorithm)
+  - [Finding Optimal k for Kmeans with elbow method](#finding-optimal-k-for-kmeans-with-elbow-method)
+  - [Distance comparison in Hierarchial algorithms:](#distance-comparison-in-hierarchial-algorithms)
+  - [Finding optimal number of clusters in Hierarchial algorithms](#finding-optimal-number-of-clusters-in-hierarchial-algorithms)
+  - [Clustering methods comparison](#clustering-methods-comparison)
 - [Association Rule Learning](#association-rule-learning)
 - [Reinforcement Learning](#reinforcement-learning)
 - [Natural Language Processing](#natural-language-processing)
@@ -114,6 +119,29 @@
 ![classification comparison](./classification%20comparison.png)
 
 # Clustering
+
+## Types of Clustering algorithm
+- kMeans, kMeans++
+- Hierarchial algorithms
+
+## Finding Optimal k for Kmeans with elbow method
+<p float="left">
+  <img src="./elbow method 1.png" width="550" height="300" />
+  <img src="./elbow method 2.png" width="550" height="300"/>
+</p>
+
+## Distance comparison in Hierarchial algorithms:
+![type of distance comparison](./hierarchial%201.png)
+
+## Finding optimal number of clusters in Hierarchial algorithms
+<p float="left">
+  <img src="./dendogram in hc.png" width="550" height="300" />
+  <img src="./dendogram in hc 2.png" width="550" height="300"/>
+</p>
+
+## Clustering methods comparison
+![clustering comparison](./clustering%20comparison.png)
+
 # Association Rule Learning
 # Reinforcement Learning
 # Natural Language Processing
