@@ -24,6 +24,9 @@
   - [Finding optimal number of clusters in Hierarchial algorithms](#finding-optimal-number-of-clusters-in-hierarchial-algorithms)
   - [Clustering methods comparison](#clustering-methods-comparison)
 - [Association Rule Learning](#association-rule-learning)
+  - [Association Rules metrics](#association-rules-metrics)
+  - [Apriori algorithm Steps](#apriori-algorithm-steps)
+  - [Elcat algorithm Steps](#elcat-algorithm-steps)
 - [Reinforcement Learning](#reinforcement-learning)
 - [Natural Language Processing](#natural-language-processing)
 - [Deep Learning](#deep-learning)
@@ -143,6 +146,29 @@
 ![clustering comparison](./clustering%20comparison.png)
 
 # Association Rule Learning
+
+## Association Rules metrics
+- Support:
+  frequency with which an itemset appears in the dataset.
+
+  `Support(A) = Number of transactions containing A / Total number of transactions`
+
+- Confidence:
+  measure of the reliability of the inference made by a rule. It is the proportion of transactions containing first itemset which contains second itemset too.
+
+  `Confidence(A → B) = Support(A ∪ B) / Support(A)`
+- Lift:
+  measure of how much more likely first itemset is to appear in transactions that contain second itemset
+  compared to its general appearance in all transactions.
+
+  `Lift(A → B) = Support(A ∪ B) / (Support(A) × Support(B))`
+
+## Apriori algorithm Steps
+![apriori](./apriori.png)
+
+## Elcat algorithm Steps
+![elcat](./elcat.png)
+
 # Reinforcement Learning
 # Natural Language Processing
 # Deep Learning
