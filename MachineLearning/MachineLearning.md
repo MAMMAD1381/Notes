@@ -30,6 +30,7 @@
 - [Reinforcement Learning](#reinforcement-learning)
   - [UCB algorithm](#ucb-algorithm)
   - [Thompson algorithm](#thompson-algorithm)
+  - [UCB vs Thompson algorithm](#ucb-vs-thompson-algorithm)
 - [Natural Language Processing](#natural-language-processing)
 - [Deep Learning](#deep-learning)
 - [Dimensionality Reduction](#dimensionality-reduction)
@@ -178,6 +179,10 @@
 
 ## Thompson algorithm
 ![thompson](./Thompson_Sampling_Slide.png)
+
+## UCB vs Thompson algorithm
+![ucb vs thompson](./ucb%20vs%20thompson.png)
+
 # Natural Language Processing
 # Deep Learning
 # Dimensionality Reduction
