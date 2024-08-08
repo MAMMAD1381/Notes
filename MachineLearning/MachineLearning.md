@@ -28,6 +28,7 @@
   - [Apriori algorithm Steps](#apriori-algorithm-steps)
   - [Elcat algorithm Steps](#elcat-algorithm-steps)
 - [Reinforcement Learning](#reinforcement-learning)
+  - [UCB algorithm](#ucb-algorithm)
 - [Natural Language Processing](#natural-language-processing)
 - [Deep Learning](#deep-learning)
 - [Dimensionality Reduction](#dimensionality-reduction)
@@ -170,6 +171,9 @@
 ![elcat](./elcat.png)
 
 # Reinforcement Learning
+
+## UCB algorithm
+![UCB](./UCB_Algorithm_Slide.png)
 # Natural Language Processing
 # Deep Learning
 # Dimensionality Reduction
