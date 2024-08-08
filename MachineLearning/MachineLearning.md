@@ -29,6 +29,7 @@
   - [Elcat algorithm Steps](#elcat-algorithm-steps)
 - [Reinforcement Learning](#reinforcement-learning)
   - [UCB algorithm](#ucb-algorithm)
+  - [Thompson algorithm](#thompson-algorithm)
 - [Natural Language Processing](#natural-language-processing)
 - [Deep Learning](#deep-learning)
 - [Dimensionality Reduction](#dimensionality-reduction)
@@ -174,6 +175,9 @@
 
 ## UCB algorithm
 ![UCB](./UCB_Algorithm_Slide.png)
+
+## Thompson algorithm
+![thompson](./Thompson_Sampling_Slide.png)
 # Natural Language Processing
 # Deep Learning
 # Dimensionality Reduction
