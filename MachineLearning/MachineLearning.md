@@ -32,6 +32,9 @@
   - [Thompson algorithm](#thompson-algorithm)
   - [UCB vs Thompson algorithm](#ucb-vs-thompson-algorithm)
 - [Natural Language Processing](#natural-language-processing)
+  - [Text Cleaning Steps for NLP](#text-cleaning-steps-for-nlp)
+  - [Types of NLP Approaches](#types-of-nlp-approaches)
+    - [Summary](#summary)
 - [Deep Learning](#deep-learning)
 - [Dimensionality Reduction](#dimensionality-reduction)
 - [Model Selection \& Boosting](#model-selection--boosting)
@@ -184,6 +187,139 @@
 ![ucb vs thompson](./ucb%20vs%20thompson.png)
 
 # Natural Language Processing
+
+## Text Cleaning Steps for NLP
+
+1. **Lowercasing**
+   - **Purpose**: Converts all characters in the text to lowercase to ensure consistency. This prevents "Word" and "word" from being treated as different tokens.
+   - **Example**: `Text` → `text`
+
+2. **Removing Punctuation**
+   - **Purpose**: Punctuation marks are often irrelevant for NLP tasks (except in specific cases like sentiment analysis or parsing). Removing them simplifies the text.
+   - **Example**: `Hello, World!` → `Hello World`
+
+3. **Removing Numbers**
+   - **Purpose**: In some contexts, numbers may not be meaningful, and removing them can reduce noise in the data. However, in certain applications like financial analysis, numbers may be relevant and should be retained.
+   - **Example**: `I have 2 apples` → `I have apples`
+
+4. **Removing Stop Words**
+   - **Purpose**: Stop words (e.g., "the," "is," "and") are common words that usually do not carry significant meaning. Removing them can help focus on more meaningful words.
+   - **Example**: `This is a sample sentence` → `sample sentence`
+
+5. **Tokenization**
+   - **Purpose**: Tokenization is the process of splitting text into individual words or tokens. This is a fundamental step in NLP, as most models work on tokens rather than raw text.
+   - **Example**: `This is a sample sentence` → `['This', 'is', 'a', 'sample', 'sentence']`
+
+6. **Removing Special Characters**
+   - **Purpose**: Special characters (e.g., `@`, `#`, `$`, `%`, `&`, etc.) often don't contribute to the meaning and can be removed to clean the text.
+   - **Example**: `Hello @world!` → `Hello world`
+
+7. **Removing Extra Whitespace**
+   - **Purpose**: Reducing multiple spaces to a single space helps in maintaining uniformity.
+   - **Example**: `Hello    world` → `Hello world`
+
+8. **Stemming or Lemmatization**
+   - **Stemming**: Reduces words to their root form by stripping suffixes, which may not always be a real word.
+     - **Example**: `running`, `runner` → `run`
+   - **Lemmatization**: Reduces words to their base form using a dictionary approach, resulting in a valid word.
+     - **Example**: `running` → `run`, `better` → `good`
+
+9. **Handling Contractions**
+   - **Purpose**: Expanding contractions to their full form can help in standardizing the text.
+   - **Example**: `don't` → `do not`, `isn't` → `is not`
+
+10. **Removing URLs, Email Addresses, and HTML Tags**
+    - **Purpose**: These elements are often not useful for NLP tasks and can be removed to clean the text.
+    - **Example**: `Visit https://example.com` → `Visit`
+
+11. **Removing Non-ASCII Characters**
+    - **Purpose**: For English text, removing non-ASCII characters ensures that the text contains only standard English characters, which is especially useful when dealing with noisy data.
+    - **Example**: `Café` → `Cafe`
+
+12. **Text Normalization**
+    - **Purpose**: Normalization may involve converting accented characters to their unaccented counterparts or normalizing variations of the same word.
+    - **Example**: `café` → `cafe`, `colour` → `color`
+
+13. **Spelling Correction**
+    - **Purpose**: Correcting spelling mistakes can improve the accuracy of tokenization and other downstream tasks.
+    - **Example**: `hte` → `the`
+
+14. **Removing Short Words**
+    - **Purpose**: Words with very few characters (e.g., one or two letters) may not contribute meaningful information, so they can be removed.
+    - **Example**: `It is a sample` → `sample`
+
+15. **Handling Repeated Characters**
+    - **Purpose**: Reducing elongated words to their base form can help in normalizing the text.
+    - **Example**: `looooove` → `love`
+
+## Types of NLP Approaches
+![types of nlp](./types%20of%20NLP.png)
+1. **Rule-Based Approaches**
+   - **Description**: Use handcrafted rules and heuristics to process and analyze text. These methods rely on linguistic knowledge and manually created rules.
+   - **Examples**:
+     - **Pattern Matching**: Using regex patterns to identify and extract specific information.
+     - **Grammar-Based Parsing**: Using predefined grammar rules to parse sentences.
+   - **Advantages**: Transparent and interpretable.
+   - **Disadvantages**: Hard to scale and adapt to new data.
+
+2. **Statistical Methods**
+   - **Description**: Use statistical techniques to model language patterns based on the frequency of word occurrences and co-occurrences.
+   - **Examples**:
+     - **n-Grams**: Modeling text based on the frequency of contiguous sequences of `n` words.
+     - **Hidden Markov Models (HMMs)**: Used for tasks like part-of-speech tagging and named entity recognition.
+   - **Advantages**: Effective for certain tasks with limited data.
+   - **Disadvantages**: Limited ability to capture long-range dependencies and semantic meaning.
+
+3. **Bag-of-Words (BoW) Model**
+   - **Description**: Represents text data by converting it into a bag of words, where each word's occurrence is counted, ignoring the order and grammar.
+   - **Examples**:
+     - **Term Frequency-Inverse Document Frequency (TF-IDF)**: Weighs word occurrences based on their frequency in the document and across the corpus.
+   - **Advantages**: Simple and easy to implement.
+   - **Disadvantages**: Ignores word order and context.
+
+4. **Word Embeddings**
+   - **Description**: Converts words into dense vector representations that capture semantic relationships and contexts.
+   - **Examples**:
+     - **Word2Vec**: Uses neural networks to learn word vectors based on their context.
+     - **GloVe (Global Vectors for Word Representation)**: Learns word vectors by factorizing word co-occurrence matrices.
+   - **Advantages**: Captures semantic meaning and relationships between words.
+   - **Disadvantages**: Fixed embeddings that do not adapt to new contexts.
+
+5. **Deep Learning Approaches**
+   - **Description**: Utilizes deep neural networks to model complex patterns in text data.
+   - **Examples**:
+     - **Recurrent Neural Networks (RNNs)**: Handles sequential data and captures dependencies over time.
+     - **Long Short-Term Memory Networks (LSTMs)**: An extension of RNNs designed to handle long-range dependencies.
+     - **Transformers**: Advanced architecture that uses self-attention mechanisms for better handling of context and dependencies. (e.g., BERT, GPT)
+   - **Advantages**: Powerful for capturing complex patterns and context.
+   - **Disadvantages**: Requires large amounts of data and computational resources.
+
+6. **Pretrained Language Models**
+   - **Description**: Models that have been pretrained on large corpora and can be fine-tuned for specific tasks.
+   - **Examples**:
+     - **BERT (Bidirectional Encoder Representations from Transformers)**: Provides deep contextualized embeddings by considering both left and right context.
+     - **GPT (Generative Pretrained Transformer)**: Generates coherent text and performs various NLP tasks with a single model.
+   - **Advantages**: Provides state-of-the-art performance for many tasks with minimal task-specific training.
+   - **Disadvantages**: Computationally expensive and large in size.
+
+7. **Hybrid Approaches**
+   - **Description**: Combines various techniques to leverage their strengths.
+   - **Examples**:
+     - **Hybrid Embeddings**: Combines traditional word embeddings with domain-specific embeddings.
+     - **Rule-Based and Machine Learning Models**: Uses rule-based preprocessing in conjunction with machine learning models for improved performance.
+   - **Advantages**: Can provide better performance by leveraging multiple methodologies.
+   - **Disadvantages**: Complexity in implementation and integration.
+
+### Summary
+
+- **Rule-Based Approaches**: Manual rules and patterns.
+- **Statistical Methods**: Frequency-based models.
+- **Bag-of-Words Model**: Simple text representation without context.
+- **Word Embeddings**: Dense representations capturing semantics.
+- **Deep Learning Approaches**: Advanced neural networks for complex patterns.
+- **Pretrained Language Models**: Models pretrained on large datasets and fine-tuned for specific tasks.
+- **Hybrid Approaches**: Combination of various techniques for enhanced performance.
+
 # Deep Learning
 # Dimensionality Reduction
 # Model Selection & Boosting
