@@ -36,6 +36,8 @@
   - [Types of NLP Approaches](#types-of-nlp-approaches)
     - [Summary](#summary)
 - [Deep Learning](#deep-learning)
+  - [Types of Activation Functions](#types-of-activation-functions)
+  - [Comparison of Activation functions](#comparison-of-activation-functions)
 - [Dimensionality Reduction](#dimensionality-reduction)
 - [Model Selection \& Boosting](#model-selection--boosting)
 
@@ -321,5 +323,47 @@
 - **Hybrid Approaches**: Combination of various techniques for enhanced performance.
 
 # Deep Learning
+
+## Types of Activation Functions
+
+1. **Linear Activation Function**
+   
+  ![linear activation](./linear%20activation.png)
+   - **Range**: (-∞, ∞) 
+   - **Purpose**: Often used in the output layer for regression tasks.
+   - **Advantages**: Directly maps inputs to outputs; simple.
+   - **Disadvantages**: Cannot introduce non-linearity, limiting its use in hidden layers.
+
+2. **Sigmoid Activation Function**
+  ![sigmoid activation](./sigmoid%20activation.png)
+   - **Range**: (0, 1)
+   - **Purpose**: Used in binary classification problems and as an activation function for the output layer.
+   - **Advantages**: Smooth gradient and output is bounded between 0 and 1.
+   - **Disadvantages**: Can cause vanishing gradients; not suitable for hidden layers in deep networks.
+
+3. **Softmax Activation Function**
+  ![softmax activation](./softmax%20activation.png)
+   - **Range**: (0, 1) and sums to 1
+   - **Purpose**: Used in the output layer for multi-class classification problems to produce probability distributions.
+   - **Advantages**: Converts logits into probabilities, useful for classification.
+   - **Disadvantages**: Not suitable for hidden layers; outputs can be unstable with high values.
+
+4. **Tanh Activation Function**
+  ![tanh activation](./tanh%20activation.png)
+   - **Range**: (-1, 1)
+   - **Purpose**: Often used in hidden layers.
+   - **Advantages**: Output is centered around zero, which can help in faster convergence.
+   - **Disadvantages**: Can suffer from vanishing gradients.
+
+5. **ReLU Activation Function**
+  ![relu activation](./relu%20activation.png)
+   - **Range**: [0, ∞)
+   - **Purpose**: Commonly used in hidden layers of deep neural networks.
+   - **Advantages**: Helps mitigate vanishing gradient problem and is computationally efficient.
+   - **Disadvantages**: Can cause dying ReLUs where neurons become inactive and stop learning.
+
+## Comparison of Activation functions
+![activation comparison](./comparison%20avtivation.png)
+
 # Dimensionality Reduction
 # Model Selection & Boosting
