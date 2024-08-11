@@ -37,7 +37,10 @@
     - [Summary](#summary)
 - [Deep Learning](#deep-learning)
   - [Types of Activation Functions](#types-of-activation-functions)
+  - [What Types of Activation Functions is used for different Layers](#what-types-of-activation-functions-is-used-for-different-layers)
   - [Comparison of Activation functions](#comparison-of-activation-functions)
+  - [Example Order of Layers in CNN](#example-order-of-layers-in-cnn)
+  - [Some Types of Kernels for CNN](#some-types-of-kernels-for-cnn)
 - [Dimensionality Reduction](#dimensionality-reduction)
 - [Model Selection \& Boosting](#model-selection--boosting)
 
@@ -362,8 +365,29 @@
    - **Advantages**: Helps mitigate vanishing gradient problem and is computationally efficient.
    - **Disadvantages**: Can cause dying ReLUs where neurons become inactive and stop learning.
 
+## What Types of Activation Functions is used for different Layers
+- ReLU => hidden layers(fully connected), convolution layers. it is used to introduce non-linearity into layers.
+- softmax => output layer (multi class Classification)
+- sigmoid => output layer (Binary Classification)
+- Tanh => RNN
+
 ## Comparison of Activation functions
 ![activation comparison](./comparison%20avtivation.png)
 
+## Example Order of Layers in CNN
+1. input layer (it can be any layer, but the input shape must specified in it)
+2. Convolution Layer
+3. pooling layer
+   
+   **repeat  2, 3 as much as needed**
+4. Flatten Layer (turns input into 1-D array, ready for Dense layers)
+5. Dense Layer 
+6. Dropout Layer
+   
+   **repeat 5, 6 as much as needed**
+7. output layer
+
+## Some Types of Kernels for CNN
+![kernels](./kernels.png)
 # Dimensionality Reduction
 # Model Selection & Boosting
