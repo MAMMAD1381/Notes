@@ -42,6 +42,8 @@
   - [Example Order of Layers in CNN](#example-order-of-layers-in-cnn)
   - [Some Types of Kernels for CNN](#some-types-of-kernels-for-cnn)
 - [Dimensionality Reduction](#dimensionality-reduction)
+  - [Dimensionality Reduction Methods](#dimensionality-reduction-methods)
+  - [Dimension Reductions Categories](#dimension-reductions-categories)
 - [Model Selection \& Boosting](#model-selection--boosting)
 
 
@@ -390,4 +392,18 @@
 ## Some Types of Kernels for CNN
 ![kernels](./kernels.png)
 # Dimensionality Reduction
+
+## Dimensionality Reduction Methods
+1. **t-SNE**: 
+    
+    uses Manifold Learning technique, very useful when dealing with high dimensional data
+
+2. **PCA**: 
+   
+   uses Principal Component Analysis, it detects patterns and correlation and it reduces the dimensionality also it can use different kernels like `rbf`
+3. **LDA**:
+   
+    uses Linear Discriminant Analysis, it needs labels
+## Dimension Reductions Categories
+![dimension reduction](./dimension%20reduction.png)
 # Model Selection & Boosting
