@@ -45,6 +45,7 @@
   - [Dimensionality Reduction Methods](#dimensionality-reduction-methods)
   - [Dimension Reductions Categories](#dimension-reductions-categories)
 - [Model Selection \& Boosting](#model-selection--boosting)
+  - [Model Selection Methods](#model-selection-methods)
 
 
 
@@ -407,3 +408,49 @@
 ## Dimension Reductions Categories
 ![dimension reduction](./dimension%20reduction.png)
 # Model Selection & Boosting
+
+## Model Selection Methods
+1. **Kfold cross validation:** it creates random test and train sample to reduce lucky accuracies
+    ```
+    kf =  KFold(10)
+    accuracies = []
+
+    for train_indexes, test_indexes in kf.split(x):
+        x_train, y_train = x[train_indexes], y[train_indexes]
+        x_test, y_test = x[test_indexes], y[test_indexes]
+
+        sc = StandardScaler()
+        x_train = sc.fit_transform(x_train)
+        x_test = sc.transform(x_test)
+
+        model = LogisticRegression()
+        model.fit(x_train, y_train)
+        predictions = model.predict(x_test)
+        
+        print(accuracy_score(y_test, predictions))
+        print(confusion_matrix(y_test, predictions))
+        print('------------------------------------')
+
+    ```
+
+2. **grid-search:** it can test different hyper-parameters to find the best model
+    ```
+    model = RandomForestClassifier()
+    param_grid = {
+        'n_estimators': [50, 100, 200],
+        'max_depth': [None, 10, 20, 30],
+        'min_samples_split': [2, 5, 10]
+    }
+    grid_search = GridSearchCV(estimator=model, param_grid=param_grid, 
+                              scoring='accuracy', cv=5, n_jobs=-1)
+    grid_search.fit(x_train, y_train)
+    best_params = grid_search.best_params_
+    best_model = grid_search.best_estimator_
+
+    print(f'Best Parameters: {best_params}')
+    y_pred = best_model.predict(x_test)
+    accuracy = accuracy_score(y_test, y_pred)
+
+    print(f'Accuracy of the Best Model: {accuracy}')
+    print(grid_search.cv_results_['mean_test_score'])
+    ```
