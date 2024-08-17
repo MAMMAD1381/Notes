@@ -12,6 +12,8 @@
   - [Types of Pooling](#types-of-pooling)
   - [why to use pooling](#why-to-use-pooling)
 - [RNN](#rnn)
+  - [Some RNN Applications](#some-rnn-applications)
+  - [Shape of Sequence Data(N, T, D)](#shape-of-sequence-datan-t-d)
 - [NLP](#nlp)
 - [Recommender Systems](#recommender-systems)
 - [Transfer Learning for Computer Vision](#transfer-learning-for-computer-vision)
@@ -180,6 +182,62 @@ the reason is that buy adding layers further the layers the more sophisticated f
 ![pooling](./images/pooling.png)
 
 # RNN
+## Some RNN Applications
+
+1. **Natural Language Processing (NLP)**
+   - **Text Generation:** RNNs can be used to generate text by predicting the next word or character in a sequence, based on the previous words or characters.
+   - **Language Translation:** RNNs are the backbone of many machine translation systems, converting text from one language to another (e.g., English to French).
+   - **Sentiment Analysis:** RNNs can analyze sequences of text (such as reviews) to determine the sentiment behind them, whether positive, negative, or neutral.
+   - **Speech Recognition:** RNNs can be used to transcribe spoken language into text by processing sequences of audio frames.
+
+2. **Time Series Forecasting**
+   - **Financial Forecasting:** RNNs are widely used to predict stock prices, sales, and other financial data by analyzing historical sequences of these data points.
+   - **Weather Prediction:** RNNs can model and predict weather conditions by analyzing historical weather data and recognizing patterns in the time series.
+
+3. **Sequence-to-Sequence Tasks**
+   - **Machine Translation:** In addition to simple language translation, RNNs can be used in more complex sequence-to-sequence tasks where the input and output are both sequences (e.g., converting spoken language into written text, or converting code in one programming language to another).
+   - **Summarization:** RNNs can be used to summarize long documents by identifying and generating the most important information from the text.
+
+4. **Multimedia Applications**
+   - **Audio Processing:** Tasks like music generation, speech synthesis, and audio classification.
+   - **Image and Video Analysis:** Includes video captioning, action recognition, and generating textual descriptions from multimedia content.
+
+5. **Audio Processing Tasks**
+   - **Music Generation:** RNNs can be used to generate sequences of musical notes, creating new melodies, harmonies, or even entire compositions by learning patterns in existing music.
+   - **Voice Generation:** RNNs can be used to generate human-like speech from text, often used in text-to-speech systems.
+
+6. **other**...
+   
+   ![rnn](./images/rnn.png)
+
+## Shape of Sequence Data(N, T, D)
+- **`N`:** The number of sequences or the number of samples.
+- **`T`:** The number of time steps in each sequence.
+- **`D`:** The number of features per time step or simply Features.
+
+**Some Examples:**
+
+1. **Text Data:** 
+   <br>
+   For a batch of sentences where each word is represented by a word embedding:
+   - **`N`:** The number of sentences.
+   - **`T`:** The number of words in each sentence.
+   - **`D`:** Dimensionality of the word embeddings.
+
+2. **Time Series Data:** 
+   <br>
+   For a batch of multivariate time series:
+   - **`N`:** The number of time series sequences.
+   - **`T`:** The number of time steps.
+   - **`D`:** The number of features recorded at each time step.
+
+3. **Video Data:**
+   <br>
+   For a batch of video clips where each frame is represented by some feature vector:
+   - **`N`:** The number of video clips.
+   - **`T`:** The number of frames in each clip.
+   - **`D`:** The dimensionality of the feature vector representing each frame.
+
 # NLP
 # Recommender Systems
 # Transfer Learning for Computer Vision
