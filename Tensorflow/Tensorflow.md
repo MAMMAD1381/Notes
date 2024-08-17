@@ -3,8 +3,14 @@
 - [Machine Learning](#machine-learning)
 - [Table of Contents](#table-of-contents)
 - [ANN](#ann)
+  - [Steps For Creating ANN model in Tensorflow](#steps-for-creating-ann-model-in-tensorflow)
   - [Why We Can't Use Sigmoid as Activation Function in hidden Layers?](#why-we-cant-use-sigmoid-as-activation-function-in-hidden-layers)
 - [CNN](#cnn)
+  - [Steps For Creating CNN model in Tensorflow](#steps-for-creating-cnn-model-in-tensorflow)
+  - [Why we Feature maps should get bigger layer after layer?](#why-we-feature-maps-should-get-bigger-layer-after-layer)
+  - [Padding Types](#padding-types)
+  - [Types of Pooling](#types-of-pooling)
+  - [why to use pooling](#why-to-use-pooling)
 - [RNN](#rnn)
 - [NLP](#nlp)
 - [Recommender Systems](#recommender-systems)
@@ -17,6 +23,61 @@
 
 # ANN
 
+## Steps For Creating ANN model in Tensorflow
+1. **initializing a Sequential model**
+2. **adding model Layers:**
+   - **Input layer:** it can be a Flatten layer or Dense layer, but the input shape must be specified
+   - **Hidden layers:** it includes combination of Dense layers with ReLU activation function and Dropout Layers to help Regularization
+   - **Output Layer:** it includes a Dense layer with Softmax activation function and n outputs for multiclass classification or sigmoid activation function and 1 output for binary classification
+3. **Compile the model with passing Optimizer and loss function and metrics**
+4. **Train the model**
+5. **Evaluate the model**
+
+    **Code Sample:**
+    ```py
+    import tensorflow as tf
+    from tensorflow.keras.models import Sequential
+    from tensorflow.keras.layers import Dense, Dropout, Flatten
+
+    # Step 1: Initialize a Sequential model
+    model = Sequential()
+
+    # Step 2: Add layers to the model
+
+    # input layer
+    model.add(Flatten(input_shape=(32, 32, 3)))  # Input layer for 32x32 RGB images
+
+    # hidden layers
+    model.add(Dense(128, activation='relu'))  # First hidden layer
+    model.add(Dropout(0.2))  # Dropout layer for regularization
+    model.add(Dense(64, activation='relu'))  # Second hidden layer
+    model.add(Dropout(0.2))  # Another Dropout layer
+    # more hidden layers if needed
+
+    # output layer
+    model.add(Dense(10, activation='softmax'))  # Output layer for 10 classes
+
+    # Step 3: Compile the model
+    model.compile(optimizer='adam',
+                  loss='sparse_categorical_crossentropy',
+                  metrics=['accuracy'])
+
+    # Load and preprocess CIFAR-10 data
+    (x_train, y_train), (x_test, y_test) = tf.keras.datasets.cifar10.load_data()
+    x_train = x_train.astype('float32') / 255.0
+    x_test = x_test.astype('float32') / 255.0
+
+    # Step 4: Train the model
+    model.fit(x_train, y_train, 
+              epochs=20, 
+              batch_size=64, 
+              validation_data=(x_test, y_test))
+
+    # Step 5: Evaluate the model
+    test_loss, test_acc = model.evaluate(x_test, y_test)
+    print(f'Test accuracy: {test_acc:.4f}')
+
+    ```
 ## Why We Can't Use Sigmoid as Activation Function in hidden Layers?
 - the values of out of sigmoid function are between 0 and 1 and centered around 0 which is not standardized
 
@@ -26,6 +87,98 @@
 - solution is to use activation functions that outputs are not limited like ReLU or leaky ReLU
   ![vanishing gradient decent](./images/gradient%20decent%20vanish.png)
 # CNN
+
+Here's the guide for creating a CNN model in TensorFlow in markdown format:
+
+## Steps For Creating CNN model in Tensorflow
+1. **Initializing a Sequential model**
+2. **Adding Model Layers:**
+   - **Input Layer:** The first layer is typically a `Conv2D` layer where the `input_shape` must be specified.
+   - **Convolutional Layers:** Add one or more `Conv2D` layers with ReLU activation. These layers learn spatial hierarchies of features from input images.
+   - **Pooling Layers:** Follow each `Conv2D` layer with a `MaxPooling2D` layer to downsample the spatial dimensions.
+   - **Flatten Layer:** After the convolutional and pooling layers, add a `Flatten` layer to convert the 2D matrices into a vector that can be input into fully connected layers.
+   - **Fully Connected Layers (Dense Layers):** Add one or more `Dense` layers with ReLU activation to learn high-level features.
+   - **Dropout Layers:** Include `Dropout` layers to help with regularization and prevent overfitting.
+   - **Output Layer:** A `Dense` layer with `Softmax` activation function and `n` outputs for multiclass classification or `Sigmoid` activation function and `1` output for binary classification.
+3. **Compile the Model:** Pass the optimizer, loss function, and metrics.
+4. **Train the Model:** Train the model using the `fit()` function, specifying the training and validation data, batch size, and the number of epochs.
+5. **Evaluate the Model:** Use the `evaluate()` function to assess the model’s performance on the test data.
+
+    **Code Sample:**
+
+    ```python
+    import tensorflow as tf
+    from tensorflow.keras.models import Sequential
+    from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense, Dropout
+
+    # Step 1: Initialize a Sequential model
+    model = Sequential()
+
+    # Step 2: Add layers to the model
+
+    # Input and first convolutional layer
+    model.add(Conv2D(32, kernel_size=(3, 3), activation='relu', input_shape=(32, 32, 3)))
+
+    # Second convolutional layer followed by pooling
+    model.add(Conv2D(64, kernel_size=(3, 3), activation='relu'))
+    model.add(MaxPooling2D(pool_size=(2, 2)))
+
+    # Third convolutional layer followed by pooling
+    model.add(Conv2D(128, kernel_size=(3, 3), activation='relu'))
+    model.add(MaxPooling2D(pool_size=(2, 2)))
+
+    # Flatten layer to convert 2D data to 1D
+    model.add(Flatten())
+
+    # Fully connected layers
+    model.add(Dense(128, activation='relu'))  # First dense layer
+    model.add(Dropout(0.5))  # Dropout layer for regularization
+
+    model.add(Dense(64, activation='relu'))  # Second dense layer
+    model.add(Dropout(0.5))  # Dropout layer for regularization
+
+    # Output layer
+    model.add(Dense(10, activation='softmax'))  # Output layer for 10 classes
+
+    # Step 3: Compile the model
+    model.compile(optimizer='adam',
+                  loss='sparse_categorical_crossentropy',
+                  metrics=['accuracy'])
+
+    # Load and preprocess CIFAR-10 data
+    (x_train, y_train), (x_test, y_test) = tf.keras.datasets.cifar10.load_data()
+    x_train = x_train.astype('float32') / 255.0
+    x_test = x_test.astype('float32') / 255.0
+
+    # Step 4: Train the model
+    model.fit(x_train, y_train, 
+              epochs=20, 
+              batch_size=64, 
+              validation_data=(x_test, y_test))
+
+    # Step 5: Evaluate the model
+    test_loss, test_acc = model.evaluate(x_test, y_test)
+    print(f'Test accuracy: {test_acc:.4f}')
+    ```
+    ![cnn](./images/cnn.png)
+
+## Why we Feature maps should get bigger layer after layer?
+the reason is that buy adding layers further the layers the more sophisticated features the collect, so the feature map should increase to be able to collect complex features
+![feature map increase](./images/feature%20map%20increase.png)
+## Padding Types
+1. Valid
+2. Same
+3. Full
+
+    ![paddings](./images/paddings.png)
+
+## Types of Pooling
+1. Max pooling
+2. average pooling
+
+## why to use pooling
+![pooling](./images/pooling.png)
+
 # RNN
 # NLP
 # Recommender Systems
