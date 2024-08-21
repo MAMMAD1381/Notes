@@ -14,6 +14,7 @@
 - [RNN](#rnn)
   - [Some RNN Applications](#some-rnn-applications)
   - [Shape of Sequence Data(N, T, D)](#shape-of-sequence-datan-t-d)
+  - [Time Series Prediction Types](#time-series-prediction-types)
 - [NLP](#nlp)
 - [Recommender Systems](#recommender-systems)
 - [Transfer Learning for Computer Vision](#transfer-learning-for-computer-vision)
@@ -238,6 +239,13 @@ the reason is that buy adding layers further the layers the more sophisticated f
    - **`T`:** The number of frames in each clip.
    - **`D`:** The dimensionality of the feature vector representing each frame.
 
+## Time Series Prediction Types
+1. **one step Prediction:**
+   
+   this Prediction involves predicting the next immediate value of Series, Relatively easier than Multi step Prediction
+2. **Multi-Step Prediction:**
+   
+   in this Prediction we predict the future values with predicted values, in other word we use newly predicted values as a valid value for our next prediction
 # NLP
 # Recommender Systems
 # Transfer Learning for Computer Vision
