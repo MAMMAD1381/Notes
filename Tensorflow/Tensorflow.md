@@ -15,6 +15,8 @@
   - [Some RNN Applications](#some-rnn-applications)
   - [Shape of Sequence Data(N, T, D)](#shape-of-sequence-datan-t-d)
   - [Time Series Prediction Types](#time-series-prediction-types)
+  - [Types of Models Used for Times Series Prediction](#types-of-models-used-for-times-series-prediction)
+  - [Comparison of Time Series Prediction Models](#comparison-of-time-series-prediction-models)
 - [NLP](#nlp)
 - [Recommender Systems](#recommender-systems)
 - [Transfer Learning for Computer Vision](#transfer-learning-for-computer-vision)
@@ -246,6 +248,34 @@ the reason is that buy adding layers further the layers the more sophisticated f
 2. **Multi-Step Prediction:**
    
    in this Prediction we predict the future values with predicted values, in other word we use newly predicted values as a valid value for our next prediction
+
+## Types of Models Used for Times Series Prediction
+1. **Auto Regressive Model:**
+
+   A linear model that predicts current values based on a combination of past values in the time series.
+   
+2. **Simple RNN Model:**
+   
+   A type of neural network designed to handle sequences by maintaining a short-term memory of past inputs.
+
+3. **GRU Model:**
+
+   A neural network that improves upon RNNs by using gating mechanisms to retain important information over time.
+
+4. **LSTM Model:**
+
+   A neural network architecture that effectively captures long-term dependencies in sequential data using a system of gates.
+
+## Comparison of Time Series Prediction Models
+
+| **Model**                | **Type**        | **Memory**                       | **Complexity**          | **Handling Long-Term Dependencies** | **Training Speed**  | **Typical Use Cases**                                         |
+|--------------------------|-----------------|----------------------------------|-------------------------|--------------------------------------|---------------------|---------------------------------------------------------------|
+| **Auto Regressive (AR)**  | Statistical     | No memory (Relies on past values)| Low                     | Not suitable                         | Fast                | Stationary time series, financial data, sales forecasting     |
+| **Simple RNN**            | Neural Network  | Short-term memory                | Medium                  | Struggles due to vanishing gradient  | Medium               | Short sequences, simple text generation, speech recognition   |
+| **GRU (Gated Recurrent Unit)** | Neural Network  | Short-term and some long-term memory | Medium-High             | Better than RNN                      | Faster than LSTM     | Financial forecasting, anomaly detection, language modeling   |
+| **LSTM (Long Short-Term Memory)** | Neural Network  | Short-term and long-term memory | High                    | Excellent                            | Slower than GRU      | Weather forecasting, stock price prediction, text summarization |
+
+
 # NLP
 # Recommender Systems
 # Transfer Learning for Computer Vision
