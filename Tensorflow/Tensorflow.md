@@ -17,6 +17,13 @@
   - [Time Series Prediction Types](#time-series-prediction-types)
   - [Types of Models Used for Times Series Prediction](#types-of-models-used-for-times-series-prediction)
   - [Comparison of Time Series Prediction Models](#comparison-of-time-series-prediction-models)
+  - [Why an AR Model can perfectly Predict the sin wave?](#why-an-ar-model-can-perfectly-predict-the-sin-wave)
+  - [RNN Structure](#rnn-structure)
+  - [Why using RNN is useful?](#why-using-rnn-is-useful)
+  - [GRU](#gru)
+  - [LSTM](#lstm)
+  - [How much These models are Capable of finding Long term patterns](#how-much-these-models-are-capable-of-finding-long-term-patterns)
+  - [How RNN can be used as a CNN](#how-rnn-can-be-used-as-a-cnn)
 - [NLP](#nlp)
 - [Recommender Systems](#recommender-systems)
 - [Transfer Learning for Computer Vision](#transfer-learning-for-computer-vision)
@@ -275,7 +282,70 @@ the reason is that buy adding layers further the layers the more sophisticated f
 | **GRU (Gated Recurrent Unit)** | Neural Network  | Short-term and some long-term memory | Medium-High             | Better than RNN                      | Faster than LSTM     | Financial forecasting, anomaly detection, language modeling   |
 | **LSTM (Long Short-Term Memory)** | Neural Network  | Short-term and long-term memory | High                    | Excellent                            | Slower than GRU      | Weather forecasting, stock price prediction, text summarization |
 
+## Why an AR Model can perfectly Predict the sin wave?
+actually proofing this is possible, but it is unnecessary, so we skip the proof and directly express the reason.
+it has been proven that weights of the equation responsible for the sin waves are always -1 and 2cos(t).
+so the linear model should only find the proximate value of 2cos(t). (this what i found out, might be wrong.)
 
+## RNN Structure
+![rnn structure](./images/rnn-structure.png)
+
+## Why using RNN is useful?
+- They can handle Sequential Data
+- Order of Contexts matter
+- They can maintain information about previous inputs in both Long and short term
+
+
+**Some Examples:**
+1. **Natural Language Processing (NLP):**
+   - **Language Modeling:** Predicting the next word in a sentence based on previous words.
+   - **Machine Translation:** Translating text from one language to another by considering the context of previous words.
+   - **Sentiment Analysis:** Understanding the sentiment of a sentence by analyzing the sequence of words.
+
+2. **Time Series Forecasting:**
+   - **Stock Price Prediction:** Predicting future stock prices based on historical data.
+   - **Weather Forecasting:** Predicting future weather conditions by analyzing past weather patterns.
+
+3. **Speech Recognition:**
+   - **Voice Command Systems:** Recognizing spoken commands by processing the sequential audio signal.
+   - **Speech-to-Text Conversion:** Transcribing spoken language into text, considering the flow and context of speech.
+
+4. **Video Analysis:**
+   - **Action Recognition:** Identifying actions in a video sequence, such as detecting whether someone is running, walking, or jumping.
+   - **Video Captioning:** Generating textual descriptions for video content by understanding the sequence of frames.
+
+5. **Music Generation:**
+   - **Composition:** Creating new music by predicting the sequence of notes or chords based on a learned model of existing music.
+
+6. **Anomaly Detection:**
+   - **Fault Detection in Manufacturing:** Identifying unusual patterns in sensor data over time that might indicate equipment failure.
+   - **Fraud Detection:** Detecting fraudulent transactions by analyzing sequences of financial activities.
+
+## GRU
+![gru](./images/gru.png)
+- **z(t):** Update Gate Vector
+  
+   - `z(t)` indicates the importance of previous inputs to current input, it uses the both current input and last inputs in a way that sum of them equals to one (`1-z` + `z` = 1).
+   - so it takes weighted sum of current and last inputs which it helps it to tackle vanishing gradient problem.
+   - note that the `z(t)` it self is just a `neuron` which `sigmoid` is applied to it fix the range between 0 and 1.
+   - ![zt](./images/zt.png)
+
+- **r(t):** Reset Gate Vector
+  - `r(t)` is neuron too. also the sigmoid function is applied to it to corrects the range between 0 and 1.
+  - r(t) is multiplied in h-1(t) element wise, so it decides that what values to remember and what to forget.
+
+![gru2](./images/gru2.png)
+
+## LSTM
+![lstm](./images/lstm.png)
+![lstm2](./images/lstm2.png)
+
+## How much These models are Capable of finding Long term patterns
+**Simple RNN** < **GRU** < **LSTM** <  **LSTM + Global Max pooling**
+
+## How RNN can be used as a CNN
+it makes sense, Because RNN's are capable of Remembering Long term patterns, for example the model can remember that it has already seen two ears in image,  
+so it can classify the image as a human. However they are not that capable like CNN's in images.
 # NLP
 # Recommender Systems
 # Transfer Learning for Computer Vision
