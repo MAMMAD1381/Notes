@@ -25,6 +25,8 @@
   - [How much These models are Capable of finding Long term patterns](#how-much-these-models-are-capable-of-finding-long-term-patterns)
   - [How RNN can be used as a CNN](#how-rnn-can-be-used-as-a-cnn)
 - [NLP](#nlp)
+  - [How to Use RNN for NLP works?](#how-to-use-rnn-for-nlp-works)
+  - [Is it Possible To Use CNN instead of RNN in NLP Tasks? Why?](#is-it-possible-to-use-cnn-instead-of-rnn-in-nlp-tasks-why)
 - [Recommender Systems](#recommender-systems)
 - [Transfer Learning for Computer Vision](#transfer-learning-for-computer-vision)
 - [GANs](#gans)
@@ -347,6 +349,39 @@ so the linear model should only find the proximate value of 2cos(t). (this what 
 it makes sense, Because RNN's are capable of Remembering Long term patterns, for example the model can remember that it has already seen two ears in image,  
 so it can classify the image as a human. However they are not that capable like CNN's in images.
 # NLP
+
+## How to Use RNN for NLP works?
+1. We prepare texts in form of an array
+   ```py
+   texts = [
+      'The old oak tree in the park swayed gently in the evening breeze, its leaves whispering secrets of the past.',
+      # ...
+      'A curious cat perched on the windowsill, watching the world outside with keen, green eyes.'
+   ]
+   ```
+2. Lowercasing texts  
+   `The` -> `the`
+3. Removing stop words  
+   **example:** `the`, `a`, `is`, ...
+4. Punctuation removal  
+   **example:** `!`, `?`, ...
+5. Stemming or Lemmatization  
+   **stemming example:** `running`, `runner`, and `ran` become `run`. it removes suffixes to get to root.  
+   **lemmatization example:** `am`, `are`, and `is` become `be`. converts words into their base or dictionary form.
+6. Removing unnecessary things:  
+   **example:** numbers, white spaces,...
+7. Splitting into text into words and assign number to each unique word  
+   we can use Tokenizer module from tensorflow
+8. Perform padding to make inputs len even
+8. create an RNN model with Embedding layer and LSTM, GRU, ... layers
+9. model is ready to train
+
+## Is it Possible To Use CNN instead of RNN in NLP Tasks? Why?
+- The CNN layers is like a feature extractor
+- CNN uses the correlation between nearby data points to reduce them and capture the best features in an image
+- if you imagine a document it has these characteristics too. the words beside each other are correlated and related.
+- for example it can detect if an email it starts with words: `free` or `off`, ... it may be spam.
+- while CNNs can handle texts but RNNs are more suitable.
 # Recommender Systems
 # Transfer Learning for Computer Vision
 # GANs
