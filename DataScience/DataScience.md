@@ -3,68 +3,97 @@
 - [Machine Learning](#machine-learning)
 - [Table of Contents](#table-of-contents)
 - [Probability](#probability)
-  - [Definition](#definition)
-  - [Basic Rules](#basic-rules)
-  - [Permutations](#permutations)
-  - [Variations](#variations)
-  - [Combinations](#combinations)
-  - [Example to Understand difference between combination and variation:](#example-to-understand-difference-between-combination-and-variation)
+  - [Basis of Probability](#basis-of-probability)
+    - [Main Topics](#main-topics)
+    - [PDF file](#pdf-file)
+  - [Combinatorics](#combinatorics)
+    - [Main Topics](#main-topics-1)
+    - [PDF file](#pdf-file-1)
   - [Symmetry of Combinations](#symmetry-of-combinations)
-  - [Conditional Probability P(A|B)](#conditional-probability-pab)
+    - [PDF file](#pdf-file-2)
+  - [Combinations with Repetition](#combinations-with-repetition)
+    - [Main Topics](#main-topics-2)
+    - [PDF file](#pdf-file-3)
   - [Bayes Rule](#bayes-rule)
-  - [Main Characteristics of Distributions:](#main-characteristics-of-distributions)
-  - [Types of Distributions](#types-of-distributions)
-- [Statics](#statics)
+    - [Main Topics](#main-topics-3)
+    - [PDF file](#pdf-file-4)
+  - [Probability Distributions](#probability-distributions)
+    - [Main Topics](#main-topics-4)
+    - [PDF file](#pdf-file-5)
+  - [Cheat Sheet For Probabilities](#cheat-sheet-for-probabilities)
 
 
 
 # Probability
-## Definition
-- The likelihood of and event occurring is called Probability.
-## Basic Rules
-    P(AB) = P(A)*P(B)
-## Permutations
-- The number of different possible ways to arrange a set of elements.
-- `Permutations(n) = n!`
 
-## Variations
-- **Variations with Repetition:**
-  ![variation](./images/variations.png)
+## Basis of Probability
+### Main Topics
+- **What is probability?**
+- **Expected Values**
+- **Probability Frequency Distribution**
+- **Complements**
+### PDF file
+- [pdf file](./pdfs/001%20Course-Notes-Basic-Probability.pdf)
 
-<br>
+## Combinatorics
+### Main Topics
+- **Permutations**
+- **Factorials**
+- **Variations**
+- **Combinations**
+- **Combinations with separate sample spaces**
 
-- **Variations without Repetition:**
-  ![variations](./images/variation%20without%20repeat.png)
-
-## Combinations
-- The number of different ways to pick certain elements of set.
-- ![comb](./images/combination.png)
-
-## Example to Understand difference between combination and variation:
-- ![comb vs var](./images/comb%20vs%20var.png)
-<br>
-
-- When picking three people out of 10:
-
-  ![comb vs var](./images/comb%20vs%20var2.png)
+### PDF file
+- [pdf file](./pdfs/001%20Course-Notes-Combinatorics.pdf)
 
 ## Symmetry of Combinations
-- Picking `x` out of `n` is the same as picking `n-x` out of `n`, because picking `x` items out of `n` is the same is picking `n-x` items to don't pick.
+- this section includes only explanation and proof for why combinations are symmetric
+### PDF file
+- [pdf file](./pdfs/007%20Symmetry-Explained.pdf)
 
-## Conditional Probability P(A|B)
--  The likelihood of an event occurring, assuming another one has already happened.  
-  `P(A|B)` = `P(A ∩ B)`/`P(B)`, `P(B|A)` = `P(A ∩ B)`/`P(A)` ⇔ `p(A)` * `P(B)` != `P(A ∩ B)`
+## Combinations with Repetition
+### Main Topics
+- **Combinations With Repetition**
+- **Applications of Combinations with Repetition**
+
+### PDF file
+- [pdf file](./pdfs/006%20Combinations-With-Repetition.pdf)
 
 ## Bayes Rule
-- `P(A ∩ B)` = `P(A|B)` * `P(B)` = `P(B|A)` * `P(A)`
+### Main Topics
+- **Bayesian Notation**
+- **Multiple Events**
+- **Intersection**
+- **Union**
+- **Mutually Exclusive Sets**
+- **Independent and Dependent Events**
+- **Conditional Probability**
+- **Law of total probability**
+- **Additive Law**
+- **The Multiplication Rule**
+- **Bayes’ Law**
 
-## Main Characteristics of Distributions:
-- **Mean:** average of data points.
-- **Variance or Standard deviation:** Variance and Standard deviation represent the spread of data points. also `sd^2 = variance`
+### PDF file
+- [pdf file](./pdfs/001%20Course-Notes-Bayesian-Inference.pdf)
 
-## Types of Distributions
+## Probability Distributions
+### Main Topics
+- **Overview of Distributions**
+- **Types of Distributions**
+- **Discrete Distributions**
+- **Uniform Distribution**
+- **Bernoulli Distribution**
+- **Binomial Distribution**
+- **Poisson Distribution**
+- **Continuous Distributions**
+- **Normal Distribution**
+- **Standardizing a Normal Distribution**
+- **Chi-Squared Distribution**
+- **Exponential Distribution**
+- **Logistic Distribution**
 
-1. **Normal Distribution**
-# Statics
+### PDF file
+- [pdf file](./pdfs/001%20Course-Notes-Probability-Distributions.pdf)
 
-
+## Cheat Sheet For Probabilities
+- [pdf file](./pdfs/003%20Probability-Cheat-Sheet.pdf)
