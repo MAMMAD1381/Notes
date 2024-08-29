@@ -29,6 +29,10 @@
   - [Is it Possible To Use CNN instead of RNN in NLP Tasks? Why?](#is-it-possible-to-use-cnn-instead-of-rnn-in-nlp-tasks-why)
 - [Recommender Systems](#recommender-systems)
 - [Transfer Learning for Computer Vision](#transfer-learning-for-computer-vision)
+  - [Popular Pre trained Models](#popular-pre-trained-models)
+  - [ImageDataGenerator](#imagedatagenerator)
+  - [Dataset Structure Compatible with ImageDataGenerator module](#dataset-structure-compatible-with-imagedatagenerator-module)
+  - [Approaches for Using pre trained models](#approaches-for-using-pre-trained-models)
 - [GANs](#gans)
 - [Deep Reinforcement Learning](#deep-reinforcement-learning)
 - [Stock Trading Project](#stock-trading-project)
@@ -384,6 +388,60 @@ so it can classify the image as a human. However they are not that capable like 
 - while CNNs can handle texts but RNNs are more suitable.
 # Recommender Systems
 # Transfer Learning for Computer Vision
+
+## Popular Pre trained Models
+each pre trained model has an special form of input, so preprocessing based on the model is necessary
+
+1. VGG
+   ![vgg](./images/vgg.png)
+2. ResNet
+   ![resnet](./images/resnet.png)
+3. Inception
+   ![inception](./images/inception.png)
+4. MobileNet
+   ![mobile](./images/mobilenet.png)
+
+## ImageDataGenerator
+   module that helps with `Data Augmentation`, `Preprocessing`, `Loading images in Baches from Disk`. and it is totally compatible with tensorflow
+## Dataset Structure Compatible with ImageDataGenerator module
+```
+dataset/
+├── train/
+│   ├── class_1/
+│   │   ├── img1.jpg
+│   │   ├── img2.jpg
+│   │   └── ...
+│   ├── class_2/
+│   │   ├── img1.jpg
+│   │   ├── img2.jpg
+│   │   └── ...
+│   └── ...
+├── validation/
+│   ├── class_1/
+│   │   ├── img1.jpg
+│   │   ├── img2.jpg
+│   │   └── ...
+│   ├── class_2/
+│   │   ├── img1.jpg
+│   │   ├── img2.jpg
+│   │   └── ...
+│   └── ...
+├── test/
+│   ├── class_1/
+│   │   ├── img1.jpg
+│   │   ├── img2.jpg
+│   │   └── ...
+│   ├── class_2/
+│   │   ├── img1.jpg
+│   │   ├── img2.jpg
+│   │   └── ...
+│   └── ...
+```
+
+## Approaches for Using pre trained models
+
+1. **Not using Data Augmentation:**
+   
 # GANs
 # Deep Reinforcement Learning
 # Stock Trading Project
