@@ -32,6 +32,7 @@
   - [Popular Pre trained Models](#popular-pre-trained-models)
   - [ImageDataGenerator](#imagedatagenerator)
   - [Dataset Structure Compatible with ImageDataGenerator module](#dataset-structure-compatible-with-imagedatagenerator-module)
+  - [Two Major Parts in Models](#two-major-parts-in-models)
   - [Approaches for Using pre trained models](#approaches-for-using-pre-trained-models)
 - [GANs](#gans)
 - [Deep Reinforcement Learning](#deep-reinforcement-learning)
@@ -438,10 +439,28 @@ dataset/
 │   └── ...
 ```
 
+## Two Major Parts in Models
+1. **Body:**
+   - includes CNN and pooling layers.
+   - it's a feature extractor only.
+   - in pre trained models parameters of body are tuned. so training on them is useless.
+2. **Head:**
+   - includes the ANN part of model and it's just fully connected layers.
+   - Pre trained models don't include this section because it should be trained specifically.
+   - when using Pre trained models we freeze the body(because it's parameters are tuned).
+   - then we append ANN layers and we start the train.
+
 ## Approaches for Using pre trained models
 
 1. **Not using Data Augmentation:**
-   
+   - when not using Data Augmentation we can calculate the output of Body section for images.
+   - then we can use these values and not doing it in all epochs.
+   - the reason is that these the Body section is freezed and tuned already and the output of images im every epoch is the same.
+   - after calculating the outputs of Body section, not train an ANN with those outputs.
+2. **Using Data Augmentation:**
+   - when using Data Augmentation, the Augmentation operations is random.
+   - so the output of Body section in each epoch is different.
+   - so you should include the body section in model too.
 # GANs
 # Deep Reinforcement Learning
 # Stock Trading Project
