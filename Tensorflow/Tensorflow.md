@@ -35,6 +35,8 @@
   - [Two Major Parts in Models](#two-major-parts-in-models)
   - [Approaches for Using pre trained models](#approaches-for-using-pre-trained-models)
 - [GANs](#gans)
+  - [GANs Include Two Major Parts](#gans-include-two-major-parts)
+  - [GANs Steps](#gans-steps)
 - [Deep Reinforcement Learning](#deep-reinforcement-learning)
 - [Stock Trading Project](#stock-trading-project)
 
@@ -462,7 +464,19 @@ dataset/
    - when using Data Augmentation, the Augmentation operations is random.
    - so the output of Body section in each epoch is different.
    - so you should include the body section in model too.
+
 # GANs
+**Definition:** Generative Adversarial Networks are tools to build human like data. it can be anything from face or simple images.
+## GANs Include Two Major Parts
+1. **Generators:**
+   - it should generate images that look real.
+2. **Discriminators:**
+   - it should detect an image is fake or good.
+
+## GANs Steps
+- Generators create images, and Discriminators should try to detect that generated images are fake or not.
+- at first the Generator starts to create random pictures which are easy for Discriminator to detect them as fake.
+- this process continues until the Discriminator can't distinct generated-fake images from real images.
 # Deep Reinforcement Learning
 # Stock Trading Project
 
