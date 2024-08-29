@@ -440,6 +440,7 @@ dataset/
 ```
 
 ## Two Major Parts in Models
+![pretrained](./images/pretrained.png)
 1. **Body:**
    - includes CNN and pooling layers.
    - it's a feature extractor only.
