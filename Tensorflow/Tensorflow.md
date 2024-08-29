@@ -36,7 +36,10 @@
   - [Approaches for Using pre trained models](#approaches-for-using-pre-trained-models)
 - [GANs](#gans)
   - [GANs Include Two Major Parts](#gans-include-two-major-parts)
-  - [GANs Steps](#gans-steps)
+  - [GANs Training Process:](#gans-training-process)
+  - [Additional Notes on GANs Training Process:](#additional-notes-on-gans-training-process)
+  - [What is the input of Generator part?](#what-is-the-input-of-generator-part)
+  - [Why the loss of Discriminator or Generator doesn't decrease?](#why-the-loss-of-discriminator-or-generator-doesnt-decrease)
 - [Deep Reinforcement Learning](#deep-reinforcement-learning)
 - [Stock Trading Project](#stock-trading-project)
 
@@ -470,13 +473,34 @@ dataset/
 ## GANs Include Two Major Parts
 1. **Generators:**
    - it should generate images that look real.
+   - Generators create images, and Discriminators should try to detect that generated images are fake or not.
 2. **Discriminators:**
    - it should detect an image is fake or good.
+   - this process continues until the Discriminator can't distinct generated-fake images from real images.
 
-## GANs Steps
-- Generators create images, and Discriminators should try to detect that generated images are fake or not.
+![gan](./images/gan.png)
+
+## GANs Training Process:
 - at first the Generator starts to create random pictures which are easy for Discriminator to detect them as fake.
-- this process continues until the Discriminator can't distinct generated-fake images from real images.
+- the training process goes on and Generator keeps getting better at creating images that look real.
+- and the Discriminator keeps getting better at detecting real vs fake images.
+- the process goes on until Discriminator can't reliably distinguish generated images as fake.
+  
+## Additional Notes on GANs Training Process:
+-  the process of training these two are done almost separately.
+-  first Discriminator is trained separately.
+-  then it's layers are freezed and combined with Generative network.
+-  then the combined network is trained.
+-  Note that when training combined network the labels should be switched.
+-  that's because the generated images to be real so the labels should be real too.
+
+## What is the input of Generator part?
+the input is Random Noise, through training the model, model learns to map the noise to image.
+
+## Why the loss of Discriminator or Generator doesn't decrease?
+![gan loss](./images/gans%20loss.png)
+because the Discriminator and Generator both keep getting better, which means the inputs of them gets harder and harder.  
+and it seems the model is not being trained good.
 # Deep Reinforcement Learning
 # Stock Trading Project
 
