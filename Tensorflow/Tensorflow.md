@@ -40,7 +40,10 @@
   - [Additional Notes on GANs Training Process:](#additional-notes-on-gans-training-process)
   - [What is the input of Generator part?](#what-is-the-input-of-generator-part)
   - [Why the loss of Discriminator or Generator doesn't decrease?](#why-the-loss-of-discriminator-or-generator-doesnt-decrease)
-- [Deep Reinforcement Learning](#deep-reinforcement-learning)
+- [Reinforcement Learning](#reinforcement-learning)
+  - [Definition](#definition)
+  - [Main Elements of Reinforcement Learning](#main-elements-of-reinforcement-learning)
+  - [Example For Elements](#example-for-elements)
 - [Stock Trading Project](#stock-trading-project)
 
 
@@ -501,6 +504,92 @@ the input is Random Noise, through training the model, model learns to map the n
 ![gan loss](./images/gans%20loss.png)
 because the Discriminator and Generator both keep getting better, which means the inputs of them gets harder and harder.  
 and it seems the model is not being trained good.
-# Deep Reinforcement Learning
+
+# Reinforcement Learning
+## Definition
+Reinforcement Learning is a machine learning or optimization technique,  
+where an agent learns to make decisions by interacting with an environment to maximize cumulative rewards.
+![rl](./images/rl.png)
+
+## Main Elements of Reinforcement Learning
+
+1. **Agent:**
+   - The learner or decision-maker in the environment. The agent takes actions to achieve a specific goal.
+
+2. **Environment:**
+   - The external system the agent interacts with. It presents the agent with states and rewards based on the actions taken.
+
+3. **State (s):**
+   - A representation of the current situation or configuration of the environment. The state gives the agent the necessary context to make decisions.
+
+4. **Action (a):**
+   - The set of all possible moves or decisions the agent can make in a given state. The agent selects actions to transition between states.
+
+5. **Reward (r):**
+   - A scalar feedback signal received by the agent after taking an action in a particular state. The reward indicates how good or bad the action was concerning achieving the goal.
+
+6. **Policy (π):**
+   - A strategy or mapping from states to actions that the agent uses to decide which action to take in a given state. The policy can be deterministic or stochastic.
+
+7. **Episode:**
+   - Represents the full session for the situation, having episodes is not necessary.
+
+8. **Value Function (V):**
+   - A function that estimates the expected cumulative reward (or return) starting from a state and following a particular policy thereafter. It reflects the long-term desirability of states.
+
+9.  **Action-Value Function (Q):**
+   - Also known as the Q-function, it estimates the expected cumulative reward of taking a specific action in a particular state and following a specific policy thereafter. 
+
+10. **Return (G):**
+   - The total accumulated reward from a particular state or time step, often discounted over time to account for the fact that future rewards are typically less certain or valuable.
+
+11. **Discount Factor (γ):**
+   - A factor (0 ≤ γ ≤ 1) that represents the importance of future rewards. A discount factor close to 1 values future rewards almost as much as immediate rewards, while a lower value puts more emphasis on immediate rewards.
+
+## Example For Elements
+
+**Scenario: Grid World**
+
+Imagine a simple grid-based environment where an agent (e.g., a robot) needs to navigate from a **start position** to a **goal position** while avoiding obstacles. The grid has rows and columns, and the agent can move **up**, **down**, **left**, or **right**.
+
+![grid](./images/gridworld.png)
+
+**1. Agent**
+- **Example:** The person navigating the grid to reach the goal.
+
+**2. Environment**
+- **Example:** The Grid World itself, and all it includes.
+
+**3. State (s)**
+- **Example:** A representation of the current situation. current state is row 2, column 3.
+
+**4. Action (a)**
+- **Example:**  up, down, left, right
+
+**5. Reward (r)**
+  - **+10** for reaching the goal.
+  - **-1** for each move to encourage shorter paths.
+  - **-5** for hitting an obstacle.
+  - or anything else ...
+
+**6. Policy (π)**
+- **Example:** A set of rules the robot follows, such as "always move towards the goal unless an obstacle blocks the path."  
+  which are coded or built like a dictionary.
+
+**7. Episode:**
+- **Example:**a game session until player has reached to goal.
+
+**8. Value Function (V)**
+- **Example:** The estimated total rewards the person can accumulate starting from position `(a, b)` following the current policy.
+
+**9. Action-Value Function (Q)**
+- **Example:** The expected rewards for the person taking a single action from a state.
+
+**10. Return (G)**
+- **Example:** The sum of all rewards from start to to end of episode.
+
+**11. Discount Factor (γ)**
+- **Example:** A discount factor of `0.9` means the person values current rewards a bit higher than future rewards.
+
 # Stock Trading Project
 
