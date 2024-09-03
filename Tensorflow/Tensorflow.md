@@ -44,6 +44,12 @@
   - [Definition](#definition)
   - [Main Elements of Reinforcement Learning](#main-elements-of-reinforcement-learning)
   - [Example For Elements](#example-for-elements)
+  - [Two Types of States](#two-types-of-states)
+  - [Exploration in Reinforcement Learning](#exploration-in-reinforcement-learning)
+  - [The Markov Assumption](#the-markov-assumption)
+  - [Markov Decision Process](#markov-decision-process)
+  - [Two Types of Problems in Reinforcement Learning](#two-types-of-problems-in-reinforcement-learning)
+  - [Monte Carlo](#monte-carlo)
 - [Stock Trading Project](#stock-trading-project)
 
 
@@ -590,6 +596,42 @@ Imagine a simple grid-based environment where an agent (e.g., a robot) needs to 
 
 **11. Discount Factor (γ)**
 - **Example:** A discount factor of `0.9` means the person values current rewards a bit higher than future rewards.
+
+## Two Types of States
+1. Discrete
+   - Finite or countable state space.
+   - **Example:** positions in grid world.
+2. Continuous
+   - Infinite or uncountable state space.
+   - **Example:** weather which is measured by sensors, all continuous values can turn into discrete values.
+
+## Exploration in Reinforcement Learning
+- Policies are for states are fixed.
+- no matter what happens and how many episodes plays,
+- visiting the same state in same situation will result to same action.
+- we issue this by adding a bit randomness to policies.
+- now the actions in each state are not deterministic.
+- this allows exploration for `Agent`.
+
+## The Markov Assumption
+It states that the future state depends only on the current state and action.  
+In other words, the system's behavior is **memoryless** regarding past states.
+![markov](./images/markov.png)
+
+## Markov Decision Process
+![st transition](./images/state%20transition.png)
+
+- **π(a|s):** `Policy of state`, given the state `s` what action `a` should be done.
+- **p(s',r|s,a)**: `State Transition Probability`, give state `s`, the action `a` is done, the `s'` is the next action and reward is `r`' 
+
+## Two Types of Problems in Reinforcement Learning
+1. **Prediction:** this problem involves predicting the value function for given state.
+2. **Control:** this problem involves finding optimal policy based on current situation of environment.
+
+## Monte Carlo
+- this algorithm relies on random sampling to estimate the value of states.
+- it's main applications are in episodic tasks.
+- 
 
 # Stock Trading Project
 
