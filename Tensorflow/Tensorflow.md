@@ -51,6 +51,8 @@
   - [Two Types of Problems in Reinforcement Learning](#two-types-of-problems-in-reinforcement-learning)
   - [Monte Carlo](#monte-carlo)
 - [Stock Trading Project](#stock-trading-project)
+- [In Depth Loss Functions](#in-depth-loss-functions)
+- [In Depth Gradient Descent](#in-depth-gradient-descent)
 
 
 
@@ -631,7 +633,8 @@ In other words, the system's behavior is **memoryless** regarding past states.
 ## Monte Carlo
 - this algorithm relies on random sampling to estimate the value of states.
 - it's main applications are in episodic tasks.
-- 
 
 # Stock Trading Project
+# In Depth Loss Functions
+# In Depth Gradient Descent
 
