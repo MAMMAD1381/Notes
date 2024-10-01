@@ -16,6 +16,21 @@
 
 # Financial Basics
 
+## Why Missing Data Exists in Financial Data?
+
+**this can happen because of following reasons:**
+
+- End of a Company, or Buying the company by rivals
+- The company didn't exists till that day
+- Low Liquidity, The company's shares won't be bought that often
+- Bad Source for gathering data
+
+## Methods To Use For Filling Missing Values in Financial Data:
+- Linear Interpolation (bad idea: because it uses future prices to fill previous prices)
+- Forward-fill
+- Backward-fill
+
+
 # Time Series Analysis
 
 # Portfolio Optimization
