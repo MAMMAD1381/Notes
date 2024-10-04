@@ -48,6 +48,48 @@
 ## Dividends
 the money company gives you for owning their stock
 
+## Q-Q plots
+
+## T-Distribution
+
+## Statistics of Distributions
+1. **1st moment of Distribution (mean)**
+2. **2nd moment of Distribution (variance)**
+3. **3rd moment of Distribution (skewness):** 
+   - this variable shows that how much a distribution has extreme positive values or extreme negative values
+   - in other ways shows the positive of negative tail
+   - for example normal distribution has 0 skewness, because it's both tails are equally distributed
+   - in terms of stock returns it is obvious that negative skewness is bad while positive skewness is good,  
+     because it means there are extreme positive returns
+   - ![skewness](./images/skewness.png)
+
+4. **4th moment of Distribution (kurtosis):**
+   - it measures the thickness of tails, or how heavy they are
+   - normal distribution has 3 kurtosis
+   - int stock returns high kurtosis often bad because it means extreme high and low returns
+   - in other word kurtosis determines the risk of distribution
+   - ![kurtosis](./images/kurtosis.png)
+
+## Confidence Intervals
+
+## Statistical Testing
+
+## Covariance and Correlation
+- Covariance is the variance between two variables(columns, or group)
+- correlation is the covariance between two variables but standardized by their standard deviation
+
+## Alpha & Betha
+![alpha betha](./images/alpha%20betha.png)
+- alpha determines how one variable is higher than other variable in general
+- betha shows how one variable changes considering another variable
+
+## Gaussian Mixture Model
+- The Gaussian itself is the Normal Distribution
+- This model performs clustering on given data
+- then predicts a Gaussian for each cluster
+
+## Volatility Clustering
+
 # Time Series Analysis
 
 # Portfolio Optimization
