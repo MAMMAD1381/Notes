@@ -30,6 +30,23 @@
 - Forward-fill
 - Backward-fill
 
+## Return Types
+- **Net Return:** R = (P(final) - P(init)) / P(init)
+- **Simple Gross Return:** Net Return + 1
+- **Log Return:** suitable for training process, because it values fall in small ranges, Log(simple Gross Return)
+
+## Adjusted close
+**it's the close price after applying stock splits and Dividends**
+![adjusted close](./images/adjusted%20close.png)
+
+## Stock Splits
+- when the stock prices go up, it becomes less possible for people to buy it's shares
+- stock splits are done buy companies to make shares more affordable for investors
+- note that when this happens the price of each share split's, but the total value that investors hold won't change
+- ![stock split](./images/stock%20split.png)
+
+## Dividends
+the money company gives you for owning their stock
 
 # Time Series Analysis
 
