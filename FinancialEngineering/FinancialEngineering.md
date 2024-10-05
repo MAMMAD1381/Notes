@@ -140,12 +140,15 @@ consider a window length, move this window on your data and calculate the mean
 - ![ses](./images/SES.png)
 as you see in this plot this models works good on train data   but when actual forcasting it fails and it just copies the most recent values
 
-## HOLT's Linear Trend Model
+## Holt's Linear Trend Model
 - just like SES HOLT is a model too
 - ![hold](./images/HOLT.png)
    unlike previous model that couldn't forecast future values, this model can forecast a trend line for future
 
-
+## Holt's Winter Model
+- it is a model just like original holt model, but it introduces seasons to calculations
+- in fact many of data's related to market has seasons
+- for example: company related to radiators selling might have higher prices in winter
 
 # Portfolio Optimization
 
