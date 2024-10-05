@@ -135,6 +135,18 @@ consider a window length, move this window on your data and calculate the mean
 - the formula: EWA = alpha*x(t) + (1-alpha)x(t-1) 
 - ![ewma](./images/EWMA.png)
 
+## Simple Exponential Smoothing Model
+- it does the job of EWMA, but it's a model that can be to forcast
+- ![ses](./images/SES.png)
+as you see in this plot this models works good on train data   but when actual forcasting it fails and it just copies the most recent values
+
+## HOLT's Linear Trend Model
+- just like SES HOLT is a model too
+- ![hold](./images/HOLT.png)
+   unlike previous model that couldn't forecast future values, this model can forecast a trend line for future
+
+
+
 # Portfolio Optimization
 
 # Algorithmic Trading
