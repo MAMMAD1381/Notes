@@ -92,6 +92,49 @@ the money company gives you for owning their stock
 
 # Time Series Analysis
 
+## Efficient Market Hypothesis (EMH)
+- you can't beat the market, because the market always reflects all available information
+- you can't access all these informations
+- in other hand you can not beat the market regularly
+
+**Assumptions EMH:**
+- Stock Market has large amount of investors that want to make money
+- These investors(generally big finance companies) Receiving and using informations are rapidly
+- So the trade prices will reflect all available information
+
+**Different Type of Information:**
+Generally speaking everything in world counts as information
+- Technical Data (price and other things of everything)
+- Companies Official Reports (is available to all people)
+- Exogenous Data (Other data, like tweets, life data, war, ...)
+- Insider Information (not available to all people, for example a company is going to bankrupt ...)
+
+## EMH Forms
+- **Weak:** future prices can not be predicted by historical data.
+- **Semi-Strong:** Stock prices instantly adjust to All available data.
+- **Strong:** Even with all public and private data, market is not beatable. (generally speaking)
+
+## Random Walk Hypothesis
+- The prediction of market is like predicting a random walk, in other hand suggests that market is unpredictable generally
+-  if some stock price follows the random walk model, the best forcast for it is just the previous value, because you can't predict
+
+## Naive Forcast
+it is the baseline for comparing models, it is based on the random walk and just copies the last value for prediction
+
+## Simple Moving Average
+consider a window length, move this window on your data and calculate the mean
+
+- ![sma](./images/SMA.png)
+   as you see in this image with increasing the window size the graph tends to show just the trend
+
+## Exponential Weighted Moving Average
+- it is just like mean, but each time that sums a new value, uses a fixed weight(alpha)
+- the alpha indicates that how much old values matter and how much new values matter
+- the alpha near 0 indicates that old values are more important
+- the alpha near 1 indicates that new values are more important
+- the formula: EWA = alpha*x(t) + (1-alpha)x(t-1) 
+- ![ewma](./images/EWMA.png)
+
 # Portfolio Optimization
 
 # Algorithmic Trading
