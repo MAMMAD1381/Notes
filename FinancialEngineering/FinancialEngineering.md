@@ -158,6 +158,18 @@ as you see in this plot this models works good on train data   but when actual f
   - **I (Integrated):** instead of using prices itself which the distribution range is big, we use the differentiated values
   - **MA (Moving Average):** it's just a multiple linear regression model of past errors
 
+## Stationarity
+- it means that the distribution of data doesn't changes overtime.
+![stationi](./images/stationarity.png)
+
+- there are two forms of Stationarity:
+  - **Strong-sense Stationarity (SSS):** the entire distribution doesn't changes overtime
+  - **Weak-sense Stationarity (WSS):** the first and second order statics including mean and co-variance doesn't changes overtime
+
+## Augmented Dickey-Fuller Test (ADF):
+- it's a statistical test for examining the stationarity of sequences
+
+
 # Portfolio Optimization
 
 # Algorithmic Trading
