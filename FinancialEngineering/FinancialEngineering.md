@@ -150,6 +150,14 @@ as you see in this plot this models works good on train data   but when actual f
 - in fact many of data's related to market has seasons
 - for example: company related to radiators selling might have higher prices in winter
 
+## ARIMA
+- this model is not like previous models that consisted of seasonality and ...
+- this model is more like a machine learning model that you have to train it on dataset
+- this is a model consists of three parts:
+  - **AR (Auto Regressive):** it's just and multiple linear regression model of past values
+  - **I (Integrated):** instead of using prices itself which the distribution range is big, we use the differentiated values
+  - **MA (Moving Average):** it's just a multiple linear regression model of past errors
+
 # Portfolio Optimization
 
 # Algorithmic Trading
