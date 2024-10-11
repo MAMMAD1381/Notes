@@ -169,6 +169,11 @@ as you see in this plot this models works good on train data   but when actual f
 ## Augmented Dickey-Fuller Test (ADF):
 - it's a statistical test for examining the stationarity of sequences
 
+## Hyper Parameters Selection for ARIMA:
+- **AR (p):** use Partial Auto Correlation Function Test
+- **I (d):** use Augmented Dickey-Fuller Test
+- **MA (q):** use Auto Correlation Function Test
+
 
 # Portfolio Optimization
 
