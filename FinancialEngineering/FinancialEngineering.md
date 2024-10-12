@@ -174,8 +174,11 @@ as you see in this plot this models works good on train data   but when actual f
 - **I (d):** use Augmented Dickey-Fuller Test
 - **MA (q):** use Auto Correlation Function Test
 
-
 # Portfolio Optimization
+
+## Two Main Statics of Portfolio
+- **Expected Return**
+- **Variance of Expected Return**
 
 # Algorithmic Trading
 
