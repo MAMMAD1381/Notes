@@ -180,7 +180,55 @@ as you see in this plot this models works good on train data   but when actual f
 - **Expected Return**
 - **Variance of Expected Return**
 
+## Market Cap
+- number of shares * share price
+
+## Risk
+- we use standard deviation to represent the risk of stock
+
+## Portfolio
+- in investing we should consider diversification
+- the sum of weights of stocks you want to have should add up to one
+- positive weight indicates long position while negative weight indicates short sell
+- when we invest in for example to different stocks, with the same weight and the same return, we can say that the rist will be
+
+## Risk-Return Plot
+- plot's the Risk(standard deviation) and Return(average Return)
+- it can be used for multiple stocks at once
+![risk return](./images/risk%20return.png)
+
+## Efficient Frontier
+![risk return2](./images/risk%20return2.png)
+- Efficient Frontier indicates high best combinations of risk-returns
+- higher returns need higher risks.
+
+## Global Minimum Variance (GMV)
+![gmv](./images/gmv.png)
+- in this subject with don't need to consider expected return
+- we should just minimize Variance
+- why?  because the expected returns are not that stable
+
+## Sharo Ratio
+- it's a way to combine Expected Return and Risk to compare two Stocks
+- SR = (Expected Return - risk free rate)/risk
+- the stock with higher sharp ratio is better
+- maximum sharp ratio:
+  ![sharp ratio](./images/max%20sharp%20ratio.png)
+
+## CAPM
+
 # Algorithmic Trading
+
+## Trend Following Strategy
+- we consider two simple moving averages
+- the window for one of them should be bigger
+- we call the small window moving average fast SMA and the other slow SMA
+    ![trend](./images/trend%20following.png)
+- when fast SMA is crossing slow SMA from below we should buy
+- when fast SMA is crossing slow SMA from above we should sell
+
+## Machine Learning Approaches
+- although forecasting the positive or negative returns are hard, but for one day forecast we can use machine learning
 
 # Reinforcement Learning (Basics)
 
