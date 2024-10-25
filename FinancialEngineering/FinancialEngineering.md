@@ -231,6 +231,7 @@ as you see in this plot this models works good on train data   but when actual f
 - although forecasting the positive or negative returns are hard, but for one day forecast we can use machine learning
 
 # Reinforcement Learning (Basics)
+## the notes for basic section are in Tensorflow course
 
 # Reinforcement Learning For Algorithmic Trading
 
