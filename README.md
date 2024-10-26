@@ -4,3 +4,4 @@
 # [Machine Learning Notes](./MachineLearning/MachineLearning.md)
 # [Tensorflow course](./Tensorflow/Tensorflow.md)
 # [DataScience course](./DataScience/DataScience.md)
+# [Financial Engineering](./FinancialEngineering/FinancialEngineering.md)

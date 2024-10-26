@@ -1,15 +1,63 @@
 # Financial Engineering
+
+---
+
 # Table of Contents
-- [Financial Engineering](#Financial-Engineering)
-- [Table of Contents](#table-of-contents)
+
 - [Financial Basics](#financial-basics)
+  - [Reasons for Missing Data](#why-missing-data-exists-in-financial-data)
+  - [Methods for Handling Missing Values](#methods-to-use-for-filling-missing-values-in-financial-data)
+  - [Return Types](#return-types)
+  - [Adjusted Close, Stock Splits, and Dividends](#adjusted-close)
+  - [Q-Q Plots](#q-q-plots)
+  - [T-Distribution](#t-distribution)
+  - [Distribution Statistics](#statistics-of-distributions)
+  - [Confidence Intervals](#confidence-intervals)
+  - [Statistical Testing](#statistical-testing)
+  - [Covariance and Correlation](#covariance-and-correlation)
+  - [Alpha and Beta](#alpha--betha)
+  - [Gaussian Mixture Model](#gaussian-mixture-model)
+  - [Volatility Clustering](#volatility-clustering)
+
 - [Time Series Analysis](#time-series-analysis)
+  - [Efficient Market Hypothesis (EMH)](#efficient-market-hypothesis-emh)
+  - [EMH Forms](#emh-forms)
+  - [Random Walk Hypothesis](#random-walk-hypothesis)
+  - [Naive Forecast](#naive-forcast)
+  - [Simple Moving Average](#simple-moving-average)
+  - [Exponential Weighted Moving Average](#exponential-weighted-moving-average)
+  - [Simple Exponential Smoothing Model](#simple-exponential-smoothing-model)
+  - [Holt's Linear Trend Model](#holts-linear-trend-model)
+  - [Holt's Winter Model](#holts-winter-model)
+  - [ARIMA](#arima)
+  - [Stationarity](#stationarity)
+  - [Augmented Dickey-Fuller Test (ADF)](#augmented-dickey-fuller-test-adf)
+  - [Hyperparameter Selection for ARIMA](#hyper-parameters-selection-for-arima)
+
 - [Portfolio Optimization](#portfolio-optimization)
+  - [Key Portfolio Statistics](#two-main-statics-of-portfolio)
+  - [Market Capitalization](#market-cap)
+  - [Risk](#risk)
+  - [Portfolio Composition](#portfolio)
+  - [Risk-Return Plot](#risk-return-plot)
+  - [Efficient Frontier](#efficient-frontier)
+  - [Global Minimum Variance (GMV)](#global-minimum-variance-gmv)
+  - [Sharpe Ratio](#sharo-ratio)
+  - [Capital Asset Pricing Model (CAPM)](#capm)
+
 - [Algorithmic Trading](#algorithmic-trading)
+  - [Trend Following Strategy](#trend-following-strategy)
+  - [Machine Learning Approaches for Trading](#machine-learning-approaches)
+
 - [Reinforcement Learning (Basics)](#reinforcement-learning-basics)
-- [Reinforcement Learning For Algorithmic Trading](#reinforcement-learning-for-algorithmic-trading)
+  
+- [Reinforcement Learning for Algorithmic Trading](#reinforcement-learning-for-algorithmic-trading)
+
 - [Statistical Factor Models & Unsupervised Machine Learning](#statistical-factor-models--unsupervised-machine-learning)
-- [Regime Detection and Sequence Modeling With Hidden Markov Models](#regime-detection-and-sequence-modeling-with-hidden-markov-models)
+
+- [Regime Detection and Sequence Modeling with Hidden Markov Models](#regime-detection-and-sequence-modeling-with-hidden-markov-models)
+
+---
 
 
 
