@@ -15,6 +15,46 @@
 - it is a bag of words model
 - it just counts the occurrence of words in a sequence
 
+## Tokenization Methods
+- Word Based Tokenization
+- Character Based Tokenization
+- Sub word Based Tokenization
+
+## StopWords
+- words like: the, is, it, ...
+- these words are unnecessary for models
+- they won't give us thing to distinct two documents, because they happen to be on all documents generally speaking
+- not using them decreases dimensionality which is great
+
+## Stemming
+- it's method to reduce the dimensionality of out vector
+- it removes the unnecessary parts of word
+- so the output of words with same meaning, but totally different writings are different
+- **example:** 
+  - `better` ==> `bett`
+  - `good` ==> `good`
+- the output word is not necessarily a real word
+- but the output is the same for related words like: `run`, `running`
+- **example:** 
+  - `happiness` ==> `happi` (not meaningful)
+  - `fishing` ==> `fish`
+
+
+## Lemmatization
+- it's method to reduce the dimensionality of out vector
+- like stemming it removes the unnecessary parts of word
+- but the method of removing is different
+- it uses real world grammar rules to reduce the word
+- and it also counts for words with the same meanings but totally different writings
+- **example:**
+  - `better` ==> `good`
+- and the output is meaningful and real
+- **example:**
+  - `running` ==> `run`
+  - `better` ==> `good` 
+  - `geese` ==> `goose`
+
+
 # Probabilistic Models
 
 ## Markov Models
