@@ -38,6 +38,14 @@
 - **example:** 
   - `happiness` ==> `happi` (not meaningful)
   - `fishing` ==> `fish`
+- **POS tags:** 
+  - the position of word affects the root of word
+  - **example:**
+    - `running` is a great way to stay healthy. (`noun`)  
+    here the running will output to running and it's doesn't changes.
+    - She is `running` in the marathon. (`verb`)  
+    in this example the running will output to run.
+  
 
 
 ## Lemmatization
