@@ -62,6 +62,45 @@
   - `better` ==> `good` 
   - `geese` ==> `goose`
 
+## Vector Similarity
+- **Example:**
+  - `car`, `vehicle` are similar
+  - `car`, `donkey` are not similar
+- intuitively this is like a function that will accept two vectors as input, and outputs the score to similarity
+
+## Applications of Vector Similarity
+- **Article Spinning**
+- **Recommender Systems**
+- **Document Retrieval**
+
+## Vector Similarity Methods
+- **Euclidean Similarity:** calculated based on Euclidean Distance.
+  ![euclidean distance](./images/euclidean%20distance.png)
+- **Cosine Similarity:** calculated based on Cosine between two vectors (the angle between two vectors).
+  ![cosine distance](./images/cosine%20distance.png)
+- when we dealing with vectors of different sizes, the cosine similarity is better.
+
+## TF-IDF (Term Frequency - Inverse Document Frequency) Vectorizer
+- it penalizes the words that appear in too many documents
+- these are the words doesn't affect the similarity of documents and just happen to be everywhere
+- we don't totally discard these words
+- we just scale down the importance of that word
+
+## TF-IDF Formula
+- ![tf idf](./images/tf%20idf.png)
+- the formula consists of two parts
+- the first part (`TF`) is about current document, token and frequency in current document
+- the second part (`IDF`) is about all documents and frequency of token in them
+
+## Variations of TF in TF-IDF
+![tf](./images/tf%20variations.png)
+
+## Variations of IDF in TF-IDF
+![idf](./images/idf%20variations.png)
+
+
+  
+
 
 # Probabilistic Models
 
