@@ -98,9 +98,27 @@
 ## Variations of IDF in TF-IDF
 ![idf](./images/idf%20variations.png)
 
+## Word Embedding
+- instead of vectorizing a sentence, we vectorize single words, 
+- so sentence becomes sequence of vectors
+- note that sequence of vectors can give us much more information comparing to a single vector for a sentence
 
-  
+## Word Embedding methods
+1. **Word2Vec:**
+- uses ANN's
+- goal is to predict, given a word, what are the most probable words around it
+  ![word2vec](./images/word2vec.png)
 
+2. **Glove:**
+- it doesn't uses Neural Networks
+- it works like a recommender system
+- for a given word, finds ratings for other words, which are words that are most probable to given words location
+
+## Word Analogies
+- the word analogies is a outcome of Word Embedding vectors
+- it means that relations between words that are understandable by us, make sense in their vectors too
+  ![analogies](./images/word%20analogies.png)
+  ![analogies](./images/word%20analogies%201.png)
 
 # Probabilistic Models
 
