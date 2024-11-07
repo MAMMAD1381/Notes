@@ -124,6 +124,26 @@
 
 ## Markov Models
 
+### Markov Models Applications
+![markov app](./images/markov%20applications.png)
+
+### Markov Model
+- it models sequence of states
+- it consists of **two main Distributions**:
+  - state transition matrix
+  - initial state distribution
+- this model outputs a probability for give sequence
+
+### Epsilon Smoothing
+- when calculating probability of sequences if a sequence hasn't appeared before, the probability of that sequence and whole sequence will become zero
+- to tackle this issue on test sets, we add an epsilon to all probabilities
+  ![epsilon smoothing](./images/epsilon%20smooting.png)
+
+### Log Probabilities
+- when calculating probability of sequences, the output probably will be very small
+- in fact very small that the computer will round it down to 0
+- to handle this issue we use log probabilities instead of normal probabilities
+
 ## Article Spinner
 
 ## Cipher Decryption
