@@ -144,6 +144,13 @@
 - in fact very small that the computer will round it down to 0
 - to handle this issue we use log probabilities instead of normal probabilities
 
+### Two Categories of Supervised Learning
+1. **Discriminative Models:**  
+  focuses on decision boundaries mostly, because it's task is to separate two classes
+  ![discriminative](./images/discriminative.png)
+2. **Generative Models:**  
+  it mostly focuses data distribution, because it should know how the generated data should be
+  ![genrative](./images/generative.png)
 ## Article Spinner
 
 ## Cipher Decryption
