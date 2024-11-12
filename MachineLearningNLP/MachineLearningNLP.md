@@ -153,7 +153,39 @@
   ![genrative](./images/generative.png)
 ## Article Spinner
 
+### What is Article Spinning
+- the action of changing a given text in a way that concept is saved, but the text isn't the original text
+
+### How it's done With Markov Model
+- we want to guess what are the probable words between other words
+- simplest order for this problem is second order markov model
+- instead of using the third token as transition token, we use middle word as transition token
+- ![article spinning](./images/article%20spinning.png)
+- it's like predicting the word based on surrounding words
+- as you guessed this methods is not that practical, but it's a really simple way to build one
+- in fact building such a system for article spinning should be more complex to not be detectable as fake text
+
 ## Cipher Decryption
+
+### What is Cipher Encryption & Decryption
+- the action of encrypting or decrypting a text using mapping
+- **example:**
+  ![cipther decryption](./images/cipher%20decryption.png)
+
+### How Cipher Decryption Works with Markov Models
+- the Goal is to use a mapping that converts the decrypted word to a sentence that makes sense.
+- in case of which sentence makes sense more we use joint probability
+- we train a markov model on corpus to learn the probabilities letters
+- the probabilities can be unigrams or bigrams. **Example:**
+  - unigrams: P(Xt | Xt-1, Xt-2, ...) = P(Xt-1)
+    ![unigram prob](./images/unigram%20prob.png)
+  - bigrams: P(Xt | Xt-1, Xt-2, ...) = P(Xt-1, Xt-2)
+
+### Practical issues
+- joint Probabilities tend to zero: use log probability instead normal probability
+- occurring new values in test set makes the join probability 0: use add one smoothing
+
+
 
 # Machine Learning Models
 
