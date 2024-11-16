@@ -120,6 +120,7 @@
   ![analogies](./images/word%20analogies.png)
   ![analogies](./images/word%20analogies%201.png)
 
+---
 # Probabilistic Models
 
 ## Markov Models
@@ -185,8 +186,7 @@
 - joint Probabilities tend to zero: use log probability instead normal probability
 - occurring new values in test set makes the join probability 0: use add one smoothing
 
-
-
+---
 # Machine Learning Models
 
 ## Spam Detection
@@ -194,6 +194,17 @@
 ## Sentiment Analysis
 
 ## Text Summarization
+### Two Types of Text Summarization Methods
+1. **Extractive:**
+   - uses important parts of original text to create summarization.
+   - it is easier
+
+2. **Abstractive:**
+   - it doesn't comes from original text necessarily 
+   - but it can be built from concept of original text.
+   - it is harder.
+
+![text summarization](./images/text%20summarization.png)
 
 ## Topic Modeling
 
