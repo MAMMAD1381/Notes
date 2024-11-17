@@ -198,6 +198,7 @@
 1. **Extractive:**
    - uses important parts of original text to create summarization.
    - it is easier
+   - text rank is one of best ways to summarize text in extractive form
 
 2. **Abstractive:**
    - it doesn't comes from original text necessarily 
@@ -207,6 +208,30 @@
 ![text summarization](./images/text%20summarization.png)
 
 ## Topic Modeling
+### Two Main Approaches for Topic Modeling and Recommender Systems
+1. **LDA (Latent Dirichlet Allocation):**
+   - Based on Bayesn net
+   - very complex
+
+2. **NMF (non-Negative Matrix Factorization):**
+   - Originally used for recommender systems
+
+### LDA as Clustering Method
+- lda is a high level clustering method, more complex than (knn, kmeans, ...)
+- **Three levels of Clustering:**
+    ![three levels of clustering](./images/three%20levels%20of%20clustering.png)
+    ![three levels of clustering](./images/three%20levels%20of%20clustering2.png)
+  1. One Cluster
+  2. more than One cluster
+  3. LDA (it's like a Two level Clustering) Doc contains Topics, Topic Contains Words
+
+### LDA API
+- **Input:** Count Vectorized of Docs
+- **Output:**
+  - Topics * Words
+    ![topic vs words](./images/Topics%20vs%20words.png)
+  - Docs * Topics
+    ![docs vs topics](./images/doc%20vs%20topics.png)
 
 # Latent Semantic Analysis
 
