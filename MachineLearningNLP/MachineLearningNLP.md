@@ -235,6 +235,27 @@
 
 # Latent Semantic Analysis
 
+## Main Usages of LSA
+1. **synonymy:** it occurs when some words have the same meaning
+2. **polysemy:** it occurs when a word has several meanings
+
+## SVD (Singular Value Decomposition)
+- it is the basic concept for LSA
+- it is used to reduce dimensionality and visualizing
+
+## How SVD Reduces Dimensions
+- it works by rotation
+- the basic idea is that we think out data has small number of dimensions
+- but it has been embedded in higher number of dimensions
+- **Example:**
+    - image embedding this happy face in 3d dimensions:
+    ![face](./images/face.png)
+    - the embedded face in 3d dimensions look like face in only some orientations
+    - bad orientation: ![line face](./images/line%20face%203d.png)
+    - good orientation: ![face 3d](./images/face%203d.png)
+    - so by rotating data in right direction and deleting the bad dimension (dimension with mostly noise) the dimensionality has reduced
+    - 
+
 # Deep Learning
 
 ## The Neuron
