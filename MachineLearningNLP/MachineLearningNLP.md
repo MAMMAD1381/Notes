@@ -254,7 +254,6 @@
     - bad orientation: ![line face](./images/line%20face%203d.png)
     - good orientation: ![face 3d](./images/face%203d.png)
     - so by rotating data in right direction and deleting the bad dimension (dimension with mostly noise) the dimensionality has reduced
-    - 
 
 # Deep Learning
 
