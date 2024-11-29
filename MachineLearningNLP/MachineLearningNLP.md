@@ -256,11 +256,32 @@
     - so by rotating data in right direction and deleting the bad dimension (dimension with mostly noise) the dimensionality has reduced
 
 # Deep Learning
+1. **The General Parts of this section is covered in previous courses**
+2. **When doing deeplearning with tensorflow it is relevant to use keras preprocessing tool**
 
 ## The Neuron
 
-## Feedforward Artificial Neural Networks 
+## Feedforward Artificial Neural Networks
+### Workflow Of ANN's for Text
+1. Preprocess Text using Tokenizer object of keras module
+2. use padding module to make all texts the same length
+3. create the Model as Follow:
+   1. create input layer with shape of texts which you declared in Padding section
+   2. create Dense layers
+   3. create Final Dense layer with desired activation function for binary or multiclass classification
+4. the rest is the same as other deep learnings
+
+### Why Normal WordToIdx is a bad approach for Vectorization
+- because when model is trained it may thinks that these words have some ordinal relations and this messes up the algorithm to converge
+- the Alternative: using embeddings or traditional approaches like tf-idf
+
+### How Embedding is trained
+- first we need a large corpus of texts
+- The embeddings are trained based on sequences of words
+- for example given a 11 token sentence, it should guess the middle word based on other 10 tokens
 
 ## Convolutional Neural Networks
+
+
 
 ## Recurrent Neural Networks
