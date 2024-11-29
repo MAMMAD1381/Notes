@@ -282,6 +282,8 @@
 
 ## Convolutional Neural Networks
 
-
-
 ## Recurrent Neural Networks
+
+### Two Important Applications of RNNs
+- POS (Part of Speech Tagging)
+- NER (Named Entity Recognition) the same as POS but, the parts are names and companies and ...
