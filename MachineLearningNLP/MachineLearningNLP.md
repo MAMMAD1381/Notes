@@ -1,6 +1,60 @@
 # MachineLearningNLP
 # Table Of Contents
 
+- [Vector Models and Text Preprocessing](#vector-models-and-text-preprocessing)  
+  - [Corpus](#corpus)  
+  - [Bag of Words](#bag-of-words)  
+  - [Count Vectorizer](#count-vectorizer)  
+  - [Tokenization Methods](#tokenization-methods)  
+  - [StopWords](#stopwords)  
+  - [Stemming](#stemming)  
+  - [Lemmatization](#lemmatization)  
+  - [Vector Similarity](#vector-similarity)  
+  - [Applications of Vector Similarity](#applications-of-vector-similarity)  
+  - [Vector Similarity Methods](#vector-similarity-methods)  
+  - [TF-IDF Vectorizer](#tf-idf-term-frequency---inverse-document-frequency-vectorizer)  
+  - [TF-IDF Formula](#tf-idf-formula)  
+  - [Variations of TF in TF-IDF](#variations-of-tf-in-tf-idf)  
+  - [Variations of IDF in TF-IDF](#variations-of-idf-in-tf-idf)  
+  - [Word Embedding](#word-embedding)  
+  - [Word Embedding Methods](#word-embedding-methods)  
+  - [Word Analogies](#word-analogies)  
+
+- [Probabilistic Models](#probabilistic-models)  
+  - [Markov Models](#markov-models)  
+  - [Markov Model Applications](#markov-models-applications)  
+  - [Epsilon Smoothing](#epsilon-smoothing)  
+  - [Log Probabilities](#log-probabilities)  
+  - [Supervised Learning Categories](#two-categories-of-supervised-learning)  
+  - [Article Spinner](#article-spinner)  
+  - [Cipher Decryption](#cipher-decryption)  
+
+- [Machine Learning Models](#machine-learning-models)  
+  - [Spam Detection](#spam-detection)  
+  - [Sentiment Analysis](#sentiment-analysis)  
+  - [Text Summarization](#text-summarization)  
+    - [Extractive Summarization](#extractive)  
+    - [Abstractive Summarization](#abstractive)  
+  - [Topic Modeling](#topic-modeling)  
+    - [LDA (Latent Dirichlet Allocation)](#lda-latent-dirichlet-allocation)  
+    - [NMF (Non-Negative Matrix Factorization)](#nmf-non-negative-matrix-factorization)  
+    - [LDA as a Clustering Method](#lda-as-clustering-method)  
+
+- [Latent Semantic Analysis (LSA)](#latent-semantic-analysis)  
+  - [Main Usages of LSA](#main-usages-of-lsa)  
+  - [Singular Value Decomposition (SVD)](#singular-value-decomposition-svd)  
+  - [How SVD Reduces Dimensions](#how-svd-reduces-dimensions)  
+
+- [Deep Learning](#deep-learning)  
+  - [Feedforward Artificial Neural Networks](#feedforward-artificial-neural-networks)  
+    - [Workflow of ANN for Text](#workflow-of-anns-for-text)  
+    - [Why Normal WordToIdx is a Bad Approach](#why-normal-wordtoidx-is-a-bad-approach-for-vectorization)  
+    - [How Embedding is Trained](#how-embedding-is-trained)  
+  - [Convolutional Neural Networks](#convolutional-neural-networks)  
+  - [Recurrent Neural Networks](#recurrent-neural-networks)  
+    - [Applications of RNN](#two-important-applications-of-rnns)  
+
+---  
 
 # Vector Models and Text Preprocessing
 ## Corpus
