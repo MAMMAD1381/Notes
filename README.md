@@ -6,3 +6,4 @@
 # [DataScience course](./DataScience/DataScience.md)
 # [Financial Engineering](./FinancialEngineering/FinancialEngineering.md)
 # [MachineLearningNLP](./MachineLearningNLP/MachineLearningNLP.md)
+# [AdvancedComputerVision](./AdvancedComputerVision/AdvancedComputerVision.md)
