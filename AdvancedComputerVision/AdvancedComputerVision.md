@@ -61,7 +61,53 @@
 ![scale problem](./images/scale%20problem.png)
 - as you see in image, different part of CNN section is connected to final layer
 
+## Problem of Scale
+- objects in image have different aspect ratio (their bounding box)
+- we can reduce the bounding box of all objects to just 4, because the vast majority of objects in world fit to these
+![bounding boxes](./images/bounding%20boxes.png)
+- then we check in what bounding box the object fits better
+
 # Neural Style Transfer
+**The Application of applying style of one image to content of another image**
+![style transger](./images/style%20transfer.png)
+
+## Steps To Do Style Transfer
+1. Optimizing the Content of new Image to Content image
+2. Optimizing the Style of new Image to Style image
+3. Optimizing the Content & Style of new image
+
+## Optimizing Content
+- as you know CNNs can capture features of images
+- the features of image are the content of image
+- what we should do is that we have the output of a CNN layer over an image (we use pretrained networks, no training)
+- we can call it original outputs
+- then we should create an image (creating input) that yields a close output to original one
+- meaning that we are optimizing new input (new generated image) with two inputs
+- we will use mse for optimization
+
+## Gram Matrix
+- we multiply the output by it's transpose and divide over number of elements
+![gram](./images/gram.png)
+
+## Optimizing Style
+- it's the same as Content Optimization with a twist
+- the original output here should be different
+- we use gram matrix as output
+- we should use gram matrix at different CNN layers to capture Style in different scales
+- the rest is same as Content Optimization
+
+## Optimizing Content & Style
+![optimize whole](./images/optimize%20whole.png)
+
 # Class Activation Maps
+- it just like the bounding box that we used for objects in images
+- this one will highlight the key parts of an image, that helped a model to select it's label
+![class activation map](./images/class%20activation%20map.png)
+- the idea behind this technique is that, after training a network like VGG
+- we know that features in the last layers were responsible for predicting the output
+- we sort of map the place that feature was found into the input image
+
 # GANs
+**I have Written about this topic in my tensorflow course notes**
+
 # ObjectLocalizationProject
